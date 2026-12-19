@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="剩但快樂｜讓每一份食物都有好去處">
+  <title>剩但快樂｜讓每一份食物都有好去處</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+<a class="navbar-brand" href="#">
+  <img src="images/字.png"剩但快樂"
+       class="logo-image"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="切換導覽列">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+      <li class="nav-item"><a class="nav-link" href="#market">惜食市集</a></li>
+      <li class="nav-item"><a class="nav-link" href="#how">平台理念</a></li>
+      <li class="nav-item"><a class="nav-link" href="#impact">友善成果</a></li>
+      <li class="nav-item"><a class="nav-link" href="#events">近期活動</a></li>
+      <li class="nav-item"><button class="btn btn-outline-green btn-sm px-3" data-bs-toggle="modal" data-bs-target="#partnerModal">成為合作夥伴</button></li>
+      <li class="nav-item"><button class="btn btn-green btn-sm px-3" id="openCart">購物袋 <span class="cart-count" id="cartCount">0</span></button></li>
+        </ul></div></div></nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          
+          <h1>讓每一份食物<br><span>都有好去處</span></h1>
+          <p class="hero-copy">｢剩」得有價值、｢但」願無匱乏、｢快樂」能循環</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-green btn-lg" href="#market">逛逛惜食市集 <span>→</span></a>
+            <a class="btn btn-light-outline btn-lg" href="#how">認識友善食光</a>
+          </div>
+          <div class="hero-note mt-4"><span class="note-icon">✳</span> 每一次購買，都是一次減少浪費的選擇！</div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-visual">
+            <div class="sun-shape"></div>
+            <div class="hero-card card-main">
+            <img src="images/首頁食物.png"
+            class="hero-food-image" alt="今日惜食推薦"
+>
+              <div class="food-label"><span>今日惜食推薦</span><strong>新鮮好食，剛剛好</strong></div>
+            </div>
+            <div class="floating-tag tag-top">🌱 一起實踐永續生活</div>
+            <div class="floating-tag tag-bottom"><strong>5–7 折</strong><span>友善惜食價格</span></div>
+            <div class="leaf leaf-one">✿</div><div class="leaf leaf-two">✳</div>
+          </div></div></div></div></header>
+
+  <section class="quick-stats">
+    <div class="container">
+      <div class="row g-3 text-center">
+        <div class="col-4"><div class="stat"><strong>15,000<span>+</span></strong><small>首年預計媒合餐點</small></div></div>
+        <div class="col-4"><div class="stat"><strong>5–7<span>折</span></strong><small>讓平價飲食更容易</small></div></div>
+        <div class="col-4"><div class="stat"><strong>1<span>個</span></strong><small>從校園開始的友善生活圈</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section market-section" id="market">
+      <div class="container">
+        <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
+          <div><span class="section-kicker"></span><h2>今天，想吃點什麼？</h2><p>精選附近店家與校園活動的友善餐食，數量有限，售完為止！</p></div>
+          <div class="market-tip"><strong>每日限量上架・把握惜食好時機</strong></strong></div>
+        </div>
+
+        <div class="market-tools">
+          <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="搜尋餐點、店家或關鍵字…" aria-label="搜尋餐點"></div>
+          <div class="filter-list" id="filterList">
+            <button class="filter-btn active" data-category="全部">全部餐點</button>
+            <button class="filter-btn" data-category="便當">🍱 便當</button>
+            <button class="filter-btn" data-category="麵包甜點">🥐 麵包甜點</button>
+            <button class="filter-btn" data-category="活動餐盒">📦 活動餐盒</button>
+            <button class="filter-btn" data-category="蔬食">🥬 蔬食</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="productGrid"></div>
+        <div class="empty-state d-none" id="emptyState">目前沒有符合條件的餐點，試試其他關鍵字或分類吧！</div>
+      </div>
+    </section>
+
+  <section class="how-section section" id="how">
+
+  <!-- 四張不規則分布的去背貼圖 -->
+  <img src="images/紅花.png" class="how-sticker sticker-one" alt="">
+  <img src="images/星星.png" class="how-sticker sticker-two" alt="">
+  <img src="images/鈴鐺.png" class="how-sticker sticker-three" alt="">
+  <img src="images/蠟燭.png" class="how-sticker sticker-four" alt="">
+
+  <div class="container">
+        <div class="text-center section-heading mb-5"><span class="section-kicker"></span><h2>讓惜食，成為一件簡單的事</h2><p>從上架、預訂到取餐，讓好食物找到下一個需要它的人。</p></div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon">
+               <img src="images/白花.png" alt="店家上架"></div>
+               <h3>店家／活動上架</h3>
+               <p>店家與校園活動單位將當日剩餘餐食上架，標示製備時間、保存方式與取餐期限。</p></div></div>
+         
+          <div class="col-md-4">
+            <div class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon">
+              <img src="images/草.png" alt="線上預訂"></div>
+              <h3>消費者線上預訂</h3>
+              <p>瀏覽附近惜食餐點，以優惠價格預訂；可選擇到店自取或指定時段定點取餐。</p></div></div>
+          
+        <div class="col-md-4">
+            <div class="step-card">
+              <div class="step-number">03</div>
+              <div class="step-icon">
+              <img src="images/大蝴蝶結.png" alt="取餐與友善循環"></div>
+              <h3>取餐與友善循環</h3>
+              <p>完成 QR Code 核銷即可取餐，累積友善點數，讓每次消費都成為支持永續的力量。</p></div></div>
+        </div> </div></section>
+    
+
+    <section class="impact-section section" id="impact">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5"><span class="section-kicker"></span><h2>每一份餐點，<br>都能帶來改變。</h2><p>將惜食轉化為環境、社會與在地經濟的正向循環！</p><a href="#partnerModal" data-bs-toggle="modal" class="text-link">加入友善行動 <span>→</span></a></div>
+          <div class="col-lg-7">
+            <div class="impact-board">
+              <div class="impact-item"><div class="impact-icon">
+              <img src="images/地球.png" alt="環境永續"></div>
+              <div><strong>環境永續</strong>
+                <p>減少可食用餐點被丟棄，降低食物浪費與相關碳排放。</p>
+                <span>SDG 12｜責任消費與生產</span></div></div>
+
+              <div class="impact-item"><div class="impact-icon">
+              <img src="images/愛心.png" alt="社區共好"></div>
+              <div><strong>社區共好</strong>
+                <p>透過待用餐與愛心餐券，讓需要的人能安心取得餐食。</p>
+                <span>SDG 2、SDG 10｜消除飢餓・減少不平等</span></div></div>
+
+              <div class="impact-item"><div class="impact-icon">
+              <img src="images/店家.png" alt="在地循環"></div>
+              <div><strong>在地循環</strong>
+                <p>協助店家回收部分成本，也創造社區彈性工作機會。</p>
+                <span>SDG 8｜尊嚴就業與經濟成長</span></div></div>
+            </div></div></div></div></section>
+
+      <section class="cta-section">
+      <div class="container">
+        <div class="cta-box"><div><span class="section-kicker"></span><h2>一份餐點的價值，不該止於打烊。</h2><p>邀請店家、校園組織與社區夥伴，一起加入友善食光。</p></div><button class="btn btn-cream btn-lg" data-bs-toggle="modal" data-bs-target="#partnerModal">我想成為合作夥伴 →</button></div>
+      </div>
+    </section>
+
+<!-- 「近期活動」 -->
+<section class="community-section" id="events">
+
+   <img src="images/草.png" class="how-sticker sticker-one" alt="">
+  <img src="images/白花.png" class="how-sticker sticker-two" alt="">
+
+  <div class="container">
+    <div class="community-heading">
+      <span class="section-kicker"></span>
+      <h2>近期活動</h2>
+      <p>讓惜食，成為生活的一部分。</p>
+      <span class="heading-spark">✳　✦　✳</span>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-md-4">
+        <article class="event-card event-cloud">
+          <span class="card-deco deco-snow">✳</span>
+          <div class="event-date"><strong>24</strong><span>DEC</span></div>
+          <span class="event-tag">校園活動</span>
+          <h3>冬日惜食分享市集</h3>
+          <p>一起交換食物、分享故事，讓每份食材都有新的可能。</p>
+          <a href="register.html" class="event-register-btn">我要參加 <span>→</span></a>
+          <span class="card-bottom-note">WINTER MARKET · 2026</span>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="event-card event-stamp">
+          <span class="stamp-hole stamp-hole-top"></span><span class="stamp-hole stamp-hole-bottom"></span>
+          <div class="event-date"><strong>28</strong><span>DEC</span></div>
+          <span class="event-tag">體驗工作坊</span>
+          <h3>剩食創意料理課</h3>
+          <p>運用日常食材與剩餘食物，發現不一樣的料理方式。</p>
+          <a href="register.html" class="event-register-btn">我要參加 <span>→</span></a>
+          <span class="card-bottom-note">COOKING WORKSHOP</span>
+        </article>
+      </div>
+      <div class="col-md-4">
+        <article class="event-card event-tree">
+          <span class="tree-star">✦</span>
+          <div class="event-date"><strong>05</strong><span>JAN</span></div>
+          <span class="event-tag">社區行動</span>
+          <h3>友善食物分享日</h3>
+          <p>邀請社區居民一起分享食物，讓資源在地方持續流動。</p>
+          <a href="register.html" class="event-register-btn">我要參加 <span>→</span></a>
+          <span class="card-bottom-note">COMMUNITY DAY</span>
+        </article></div> </div></div></section>
+
+
+
+  
+  </main>
+
+  <footer><div class="container d-flex flex-wrap justify-content-between gap-3"><div class="footer-brand">剩但快樂•友善食光<span></span><small>讓惜食成為日常，讓社區更加友善。</small></div><div class="footer-copy">© 2026 剩但快樂平台｜課程企劃展示網站<br><small>本網站為前端互動示範，餐點與數據皆為模擬資料。</small></div></div></footer>
+
+  <!-- 購物袋側邊欄 -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle">
+    <div class="offcanvas-header"><div><span class="section-kicker">YOUR GOOD FOOD</span><h5 class="offcanvas-title" id="cartTitle">我的購物袋</h5></div><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="關閉"></button></div>
+    <div class="offcanvas-body"><div id="cartItems"></div><div class="cart-summary"><div class="d-flex justify-content-between"><span>餐點小計</span><strong id="cartSubtotal">$0</strong></div><div class="d-flex justify-content-between mt-2"><span>平台配送費（示範）</span><span id="deliveryFee">$0</span></div><hr><div class="d-flex justify-content-between total-row"><span>合計</span><strong id="cartTotal">$0</strong></div><div class="checkout-note">目前為展示用購物流程，不會實際收款。</div><button class="btn btn-green w-100 mt-3" id="checkoutBtn">前往結帳</button></div></div>
+  </div>
+
+  <!-- 結帳的視窗 -->
+  <div class="modal fade" id="checkoutModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">完成友善預訂</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body">
+    <div class="mb-3"><label class="form-label">取餐方式</label><select class="form-select" id="pickupMethod"><option value="0">到店自取（免配送費）</option><option value="15">定點集單配送（$15）</option></select></div>
+    <div class="mb-3"><label class="form-label">取餐時段</label><select class="form-select"><option>今日 12:30–13:30</option><option>今日 19:30–20:30</option><option>依店家頁面指定時間</option></select></div>
+    <div class="mb-3"><label class="form-label">聯絡稱呼</label><input class="form-control" id="customerName" placeholder="請輸入稱呼"></div>
+    <div class="form-check"><input class="form-check-input" type="checkbox" id="donateCheck"><label class="form-check-label" for="donateCheck">結帳時加購 $20 愛心餐，支持待用餐計畫</label></div>
+    <div class="checkout-total mt-3">預估金額：<strong id="checkoutTotal">$0</strong></div>
+  </div><div class="modal-footer"><button class="btn btn-green w-100" id="confirmOrder">確認預訂</button></div></div></div></div>
+
+  <!-- 合作夥伴視窗 -->
+  <div class="modal fade" id="partnerModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">加入友善食光</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p class="text-muted small">歡迎餐飲店家、校園社團、活動主辦單位與企業加入惜食行動。</p><form id="partnerForm"><div class="mb-3"><label class="form-label">合作類型</label><select class="form-select" required><option value="">請選擇</option><option>餐飲店家</option><option>校園社團／活動單位</option><option>企業 ESG 合作</option><option>社福／社區組織</option></select></div><div class="mb-3"><label class="form-label">單位名稱</label><input class="form-control" required placeholder="請輸入單位名稱"></div><div class="mb-3"><label class="form-label">聯絡信箱</label><input type="email" class="form-control" required placeholder="name@example.com"></div><button class="btn btn-green w-100">送出合作意願</button></form></div></div></div></div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="liveToast" class="toast" role="status"><div class="toast-header"><strong class="me-auto">友善食光</strong><small>剛剛</small><button type="button" class="btn-close" data-bs-dismiss="toast"></button></div><div class="toast-body" id="toastMessage">已加入購物袋！</div></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

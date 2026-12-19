@@ -1,0 +1,886 @@
+ :root{--green:#315c45;--green2:#47775a;--mint:#eaf1e8;--cream:#f8f6ef;--orange:#e9a45d;--ink:#26352c;--muted:#788078}
+*{box-sizing:border-box}body{font-family:'Noto Sans TC',sans-serif;color:var(--ink);background:#fff;font-size:15px}.navbar{background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #edf0eb}.navbar-brand{font-weight:800;color:var(--green);font-size:1.25rem;letter-spacing:.02em}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--green);color:#fff;font-size:17px}.brand-dot,.footer-brand span{color:var(--orange)}.nav-link{font-weight:600;color:#526157!important}.nav-link:hover{color:var(--green)!important}.btn-green{background:var(--green);color:#fff;border:1px solid var(--green);border-radius:999px;font-weight:700;padding:11px 22px}.btn-green:hover{background:#244633;color:#fff;border-color:#244633}.btn-outline-green{border:1px solid #b7c8b9;color:var(--green);border-radius:999px;font-weight:700}.btn-outline-green:hover{background:var(--mint);color:var(--green)}.cart-count{display:inline-grid;place-items:center;background:var(--orange);color:#fff;width:20px;height:20px;border-radius:50%;font-size:11px;margin-left:4px}
+.hero{background:var(--cream);padding:86px 0 78px;overflow:hidden}.eyebrow,.section-kicker{font-size:.72rem;letter-spacing:.16em;font-weight:800;color:var(--green2)}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;background:#e9eee5;border-radius:30px}.eyebrow-dot{width:7px;height:7px;background:var(--orange);border-radius:50%}h1{font-size:clamp(2.8rem,5.2vw,4.6rem);font-weight:800;line-height:1.22;letter-spacing:-.055em;margin:22px 0}h1 span{color:var(--green2)}.hero-copy{max-width:500px;color:#68736a;line-height:1.95;font-size:1.02rem}.btn-lg{font-size:.95rem;padding:13px 23px}.btn-light-outline{border:1px solid #cbd2c8;border-radius:999px;color:var(--green);font-weight:700}.btn-light-outline:hover{background:#fff}.hero-note{font-size:.83rem;color:#7b847b}.note-icon{color:var(--orange);font-size:1.2rem;margin-right:6px}.hero-visual{height:390px;position:relative;display:grid;place-items:center}.sun-shape{position:absolute;width:330px;height:330px;background:#e8eddf;border-radius:48% 52% 43% 57%;transform:rotate(-14deg)}.card-main{z-index:1;width:min(340px,75%);height:280px;border:0;border-radius:30px;background:#fff;box-shadow:0 24px 60px #455b431b;transform:rotate(4deg);display:flex;flex-direction:column;align-items:center;justify-content:center}.food-illustration{font-size:115px;filter:drop-shadow(0 12px 8px #344b2420)}.food-label{text-align:center;display:flex;flex-direction:column;gap:3px}.food-label span{font-size:.75rem;color:#879187}.food-label strong{font-size:1rem;color:var(--green)}.floating-tag{position:absolute;z-index:2;background:#fff;border-radius:15px;padding:12px 16px;box-shadow:0 12px 35px #26352c18;font-size:.78rem;font-weight:600}.tag-top{top:35px;right:0;transform:rotate(3deg)}.tag-bottom{bottom:35px;left:0;display:flex;align-items:center;gap:10px}.tag-bottom strong{font-size:1.5rem;color:var(--orange)}.tag-bottom span{color:#657168}.leaf{position:absolute;color:#a5b99a}.leaf-one{font-size:45px;right:8%;bottom:12%}.leaf-two{font-size:30px;left:9%;top:12%}
+.quick-stats{padding:25px 0;border-bottom:1px solid #edf0eb}.stat{display:flex;flex-direction:column;gap:3px}.stat strong{font-size:1.7rem;color:var(--green);font-weight:800}.stat strong span{font-size:.95rem;margin-left:2px}.stat small{font-size:.75rem;color:#858e85}
+.section{padding:88px 0}.section-heading h2,.impact-section h2{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.04em;margin:12px 0}.section-heading p,.impact-section p{color:var(--muted);line-height:1.8;margin-bottom:0}.market-tip{font-size:.8rem;color:#8a8f84;background:var(--cream);padding:10px 15px;border-radius:30px}.market-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:35px 0 28px}.search-wrap{display:flex;align-items:center;gap:10px;border:1px solid #e4e9e2;border-radius:12px;padding:0 14px;min-width:min(100%,310px);height:46px}.search-wrap span{font-size:25px;color:#829184}.search-wrap input{border:0;outline:0;width:100%;font:inherit;font-size:.85rem}.filter-list{display:flex;flex-wrap:wrap;gap:8px}.filter-btn{border:1px solid #e2e8e0;background:#fff;color:#647166;border-radius:30px;padding:9px 14px;font-size:.78rem;font-weight:600}.filter-btn.active,.filter-btn:hover{background:var(--green);border-color:var(--green);color:#fff}.food-card{border:1px solid #edf0eb;border-radius:19px;overflow:hidden;height:100%;transition:.25s;background:#fff}.food-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #26352c12}.food-photo{height:175px;display:grid;place-items:center;font-size:75px;position:relative;background:var(--photo-bg,#f3eee3)}.food-badge{position:absolute;top:13px;left:13px;background:#fff;color:var(--green);font-size:.68rem;font-weight:800;padding:6px 10px;border-radius:30px}.food-remaining{position:absolute;right:12px;bottom:12px;background:#344f3d;color:#fff;padding:6px 9px;border-radius:8px;font-size:.67rem}.food-info{padding:17px}.food-shop{font-size:.7rem;color:#89938a;margin-bottom:6px}.food-title{font-size:1.02rem;font-weight:800;margin-bottom:7px}.food-desc{font-size:.76rem;color:#818b82;min-height:38px;line-height:1.6}.food-meta{font-size:.7rem;color:#8b948b;margin:12px 0}.price-row{display:flex;align-items:center;justify-content:space-between}.price-now{font-size:1.25rem;color:var(--green);font-weight:800}.price-old{font-size:.75rem;color:#a6ada5;text-decoration:line-through;margin-left:5px}.add-btn{width:34px;height:34px;border:0;border-radius:50%;background:var(--mint);color:var(--green);font-size:21px;font-weight:700}.add-btn:hover{background:var(--green);color:#fff}.empty-state{text-align:center;padding:45px;color:#89938a;background:var(--cream);border-radius:16px}
+.how-section{background:#f7f8f4}.text-center .section-heading p{max-width:600px;margin:auto}.step-card{height:100%;background:#fff;border-radius:18px;padding:28px;position:relative;border:1px solid #edf0eb}.step-number{position:absolute;right:24px;top:22px;font-size:.8rem;font-weight:800;color:#c6d2c4;letter-spacing:.1em}.step-icon{width:55px;height:55px;border-radius:16px;background:var(--mint);display:grid;place-items:center;font-size:25px;margin-bottom:22px}.step-card h3{font-size:1.05rem;font-weight:800}.step-card p{color:#818b82;font-size:.82rem;line-height:1.85;margin:10px 0 0}.impact-section{background:#fff}.impact-board{background:var(--cream);padding:25px 30px;border-radius:22px}.impact-item{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid #e8e9df}.impact-item:last-child{border:0}.impact-icon{width:48px;height:48px;flex:0 0 48px;border-radius:15px;background:#fff;display:grid;place-items:center;font-size:22px}.impact-item strong{font-size:.98rem}.impact-item p{font-size:.78rem;margin:5px 0}.impact-item span{font-size:.68rem;color:var(--green2);font-weight:700}.text-link{display:inline-block;color:var(--green);font-weight:800;text-decoration:none;margin-top:22px}.text-link span{margin-left:6px}.cta-section{padding:0 0 85px}.cta-box{background:var(--green);color:#fff;border-radius:24px;padding:38px 45px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta-box .section-kicker{color:#c5d6c5}.cta-box h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;margin:10px 0}.cta-box p{color:#d1ddd2;margin:0;font-size:.85rem}.btn-cream{background:#f6f1e5;color:var(--green);border-radius:30px;font-weight:800;white-space:nowrap}.btn-cream:hover{background:#fff;color:var(--green)}footer{background:#f7f8f4;padding:30px 0}.footer-brand{font-size:1.1rem;font-weight:800;color:var(--green)}.footer-brand small{display:block;font-size:.68rem;font-weight:400;color:#8a948a;margin-top:4px}.footer-copy{text-align:right;color:#8a948a;font-size:.7rem;line-height:1.8}.offcanvas{max-width:430px}.offcanvas-title{font-weight:800;margin-top:5px}.cart-line{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid #edf0eb}.cart-emoji{width:54px;height:54px;display:grid;place-items:center;background:var(--cream);border-radius:12px;font-size:27px}.cart-line-info{flex:1}.cart-line-info strong{display:block;font-size:.85rem}.cart-line-info small{color:#89938a}.qty-controls{display:flex;align-items:center;gap:8px;margin-top:8px}.qty-controls button{border:1px solid #dce5da;background:#fff;color:var(--green);border-radius:50%;width:23px;height:23px;line-height:1}.remove-btn{border:0;background:none;color:#a2aaa1;font-size:.72rem}.cart-summary{margin-top:25px}.cart-summary>div{font-size:.83rem;color:#6f7b70}.cart-summary strong{color:var(--ink)}.total-row{font-size:1rem!important;font-weight:800}.total-row strong{font-size:1.3rem;color:var(--green)}.checkout-note{font-size:.68rem;color:#9aa29a;margin-top:14px}.empty-cart{text-align:center;color:#8b948b;padding:55px 10px}.empty-cart div{font-size:45px;margin-bottom:12px}.modal-content{border:0;border-radius:18px;overflow:hidden}.modal-header,.modal-footer{border-color:#edf0eb;padding:20px 24px}.modal-title{font-weight:800}.modal-body{padding:22px 24px}.form-label{font-size:.8rem;font-weight:700;color:#536257}.form-control,.form-select{border-color:#e1e8df;border-radius:10px;padding:11px}.form-control:focus,.form-select:focus{border-color:#8da88e;box-shadow:0 0 0 .2rem #315c4515}.form-check-label{font-size:.8rem;color:#667267}.checkout-total{background:var(--mint);padding:13px;border-radius:10px;display:flex;justify-content:space-between}.checkout-total strong{color:var(--green);font-size:1.2rem}.toast{border:1px solid #e4e9e2;border-radius:12px;overflow:hidden}.toast-header{background:#f7f8f4}
+@media(max-width:767px){.hero{padding:58px 0 45px}.hero-visual{height:315px;margin-top:5px}.sun-shape{width:260px;height:260px}.card-main{height:230px}.food-illustration{font-size:90px}.tag-top{right:0;top:8px}.tag-bottom{bottom:12px}.section{padding:65px 0}.market-tools{align-items:stretch}.filter-list{gap:6px}.filter-btn{padding:8px 11px}.cta-box{padding:28px;display:block}.cta-box .btn{margin-top:22px}.footer-copy{text-align:left}.impact-board{padding:18px}.quick-stats .stat strong{font-size:1.35rem}.quick-stats .stat small{font-size:.65rem}}
+
+/* =====================================================
+   SAVE GOOD FOOD｜Christmas Market theme overrides
+   ===================================================== */
+:root {
+  --green: #24543A;
+  --green2: #39734D;
+  --mint: #F1EBDD;
+  --cream: #FFF8EA;
+  --orange: #E9B957;
+  --ink: #392D27;
+  --muted: #82766B;
+  --christmas-red: #B83232;
+  --christmas-green: #24543A;
+  --christmas-gold: #E9B957;}
+
+/* 明體Noto Serif TC */
+html, body, button, input, textarea, select {
+  font-family: 'Noto Serif TC', 'PMingLiU', 'MingLiU', serif !important;}
+body { background: var(--cream); color: var(--ink); font-size: 16px; }
+.navbar { background: #FFF8EA; backdrop-filter: none; border-bottom: 1px solid #EADCC5; }
+.navbar-brand, .nav-link { color: var(--christmas-green); }
+.nav-link:hover { color: var(--christmas-red) !important; }
+.brand-mark { background: var(--christmas-red); border-radius: 5px; }
+.brand-dot, .footer-brand span { color: var(--christmas-red); }
+.btn-green { background: var(--christmas-red); color: #fff; border: 1px solid var(--christmas-red); border-radius: 6px; }
+.btn-green:hover { background: #982727; border-color: #982727; color: #fff; }
+.btn-outline-green { border: 1px solid var(--christmas-green); color: var(--christmas-green); border-radius: 6px; }
+.btn-outline-green:hover { background: var(--christmas-green); color: #fff; }
+.cart-count { background: var(--christmas-red); color: #fff; }
+.hero {background:
+    linear-gradient(
+      rgba(255, 248, 234, 0.45),
+      rgba(255, 248, 234, 0.45)),
+    url("images/底圖2淡化版.png");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  padding: 86px 0 78px;}
+.eyebrow, .section-kicker { color: var(--christmas-red); }
+.eyebrow { background: #F8DCD2; border-radius: 4px; }
+.eyebrow-dot { background: var(--christmas-red); }
+h1 { color: var(--christmas-green); letter-spacing: 0; }
+h1 span { color: var(--christmas-red); }
+.hero-copy { color: #69594B; }
+.btn-light-outline { border: 1px solid #B9A58B; border-radius: 6px; color: var(--christmas-green); }
+.hero-note { color: #796B5E; }
+.note-icon { color: var(--christmas-red); }
+.sun-shape { background: #E8D4B4; border-radius: 50%; transform: none; }
+.card-main { border-radius: 8px; box-shadow: 0 8px 20px #49342118; }
+.floating-tag { border-radius: 6px; box-shadow: 0 4px 12px #49342115; }
+.tag-bottom strong { color: var(--christmas-red); }
+.leaf { color: var(--christmas-green); }
+.quick-stats {
+  padding: 32px 0;
+  background: #FFF9EC;
+  border-top: 1px solid #E4D3BB;
+  border-bottom: 1px solid #E4D3BB;}
+.stat strong { color: var(--christmas-red); }
+.stat small, .section-heading p, .impact-section p { color: var(--muted); }
+.section-heading h2, .impact-section h2 { color: var(--christmas-green); letter-spacing: 0; }
+.market-tip, .empty-state { background: #F3E7D5; color: #76624F; border-radius: 5px; }
+.search-wrap { border: 1px solid #DCCBB4; border-radius: 6px; background: #fff; }
+.filter-btn { border: 1px solid #DCCBB4; border-radius: 6px; color: var(--christmas-green); }
+.filter-btn.active, .filter-btn:hover { background: var(--christmas-green); border-color: var(--christmas-green); color: #fff; }
+.food-card { border: 1px solid #E8DCCB; border-radius: 8px; box-shadow: none; transition: transform .2s ease, box-shadow .2s ease; }
+.food-card:hover { transform: translateY(-3px); box-shadow: 0 8px 18px #49342112; }
+.food-badge { background: var(--christmas-red); color: #fff; border-radius: 4px; }
+.food-remaining { background: var(--christmas-green); border-radius: 4px; }
+.food-shop, .food-desc, .food-meta { color: #82766B; }
+.food-title { color: var(--ink); font-weight: 700; }
+.price-now { color: var(--christmas-red); }
+.add-btn { background: #F6E5D5; color: var(--christmas-red); border-radius: 5px; }
+.add-btn:hover { background: var(--christmas-red); color: #fff; }
+.how-section { background: #F3E7D5; }
+.step-card { border: 1px solid #E5D5C1; border-radius: 8px; box-shadow: none; }
+.step-number { color: #C6A879; }
+.step-icon { background: #F8E2D6; border-radius: 8px; }
+.step-card h3 { color: var(--christmas-green); }
+.step-card p { color: #786B5D; }
+.impact-section { background: var(--cream); }
+.impact-board {
+  background:
+    linear-gradient(
+      rgba(248, 241, 229, 0.85),
+      rgba(248, 241, 229, 0.85)),
+    url("images/聖誕底圖2.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 18px;
+  padding: 30px;
+  border: 1px solid #F8E2D6;}
+
+.cta-box {background:
+        linear-gradient(
+            rgba(36, 84, 58, 0.4),
+            rgba(36, 84, 58, 0.4)),
+        url("images/綠底.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;}
+
+.cta-box .section-kicker { color: #E9C77D; }
+.cta-box h2 { color: #fff; }
+.cta-box p { color: #E9E5D8; }
+.btn-cream { background: #FFF2D9; color: var(--christmas-red); border-radius: 5px; }
+.btn-cream:hover { background: #fff; color: var(--christmas-red); }
+footer { background: #EDE0CC; border-top: 1px solid #DCCBB4; }
+.footer-brand { color: var(--christmas-green); }
+.footer-copy { color: #796B5E; }
+.cart-line { border-color: #EADCC5; }
+.cart-emoji { background: #F3E7D5; border-radius: 6px; overflow: hidden; }
+.cart-emoji img { width: 100%; height: 100%; object-fit: contain; }
+.qty-controls button { border-color: #DCCBB4; color: var(--christmas-green); }
+.remove-btn { color: var(--christmas-red); }
+.total-row strong, .checkout-total strong { color: var(--christmas-red); }
+.modal-content { border-radius: 8px; }
+.modal-header, .modal-footer { border-color: #EADCC5; }
+.form-label { color: var(--christmas-green); }
+.form-control, .form-select { border-color: #DCCBB4; border-radius: 5px; }
+.form-control:focus, .form-select:focus { border-color: var(--christmas-green); box-shadow: 0 0 0 .15rem #24543A20; }
+.checkout-total { background: #F3E7D5; border-radius: 5px; }
+.toast { border: 1px solid #EADCC5; border-radius: 6px; }
+.toast-header { background: #F3E7D5; }
+
+/* 商品圖片與商品網格*/
+#productGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  margin: 0;}
+#productGrid > [class*="col-"] {
+  width: auto;
+  max-width: none;
+  padding: 0;}
+.food-card { width: 100%; height: 100%; }
+.food-photo {
+  height: 250px;
+  width: 100%;
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: #F3E7D5;}
+.food-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  padding: 8px;}
+.food-image.image-unavailable { visibility: hidden; }
+.food-badge { position: absolute; top: 13px; left: 13px; z-index: 1; }
+.food-remaining { position: absolute; right: 12px; bottom: 12px; z-index: 1; }
+
+/* 手機與平板 */
+@media (max-width: 991px) {#productGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }}
+@media (max-width: 575px) {#productGrid { grid-template-columns: 1fr; gap: 16px; }.food-photo { height: 230px; }}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+
+/* 修正商品圖片區 */
+.food-photo {height: 250px !important;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0 !important;
+  background: #F3E7D5;}
+
+.food-image {display: block;
+  width: 100%;
+  height: 100%;
+  padding: 8px;
+  object-fit: contain;
+  font-size: 0;}
+
+.food-image.image-unavailable {display: none;}
+
+
+
+/* 商品圖片外框 */
+.food-photo {width: 100%;
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+  background-color: #F3E7D5;
+  border-radius: 12px 12px 0 0;}
+
+/* 商品圖片 */
+.food-image {display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;}
+
+
+/* 手機版圖片高度 */
+@media (max-width: 576px) {.food-photo {height: 200px;}}
+
+/* =========================
+   首頁主視覺互動
+========================= */
+
+.hero-card {transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transform-style: preserve-3d;
+  will-change: transform;}
+
+.food-illustration {transition: transform 0.4s ease;}
+
+.hero-card:hover .food-illustration {transform: scale(1.12) rotate(-6deg);}
+
+.floating-tag {animation: gentleFloat 4s ease-in-out infinite;}
+
+.tag-bottom {nimation-delay: 1s;}
+
+@keyframes gentleFloat {0%, 100% {transform: translateY(0);}
+  50% {transform: translateY(-9px);}}
+
+/* =========================
+   商品卡片互動
+========================= */
+
+#productGrid > * {transition: transform 0.3s ease;}
+
+#productGrid .card {transition: transform 0.3s ease, box-shadow 0.3s ease;}
+
+#productGrid .card:hover {transform: translateY(-8px);box-shadow: 0 15px 35px rgba(35, 75, 48, 0.13);}
+
+#productGrid img {transition: transform 0.45s ease;}
+
+#productGrid .card:hover img {transform: scale(1.06);}
+
+/* =========================
+   滾動進場動畫
+========================= */
+
+.reveal {opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;}
+
+.reveal.show {opacity: 1;
+  transform: translateY(0);}
+
+/* =========================
+   步驟卡片互動
+========================= */
+
+.step-card {transition: transform 0.35s ease, box-shadow 0.35s ease;}
+
+.step-card:hover {transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(35, 75, 48, 0.12);}
+
+.step-icon {display: inline-block;transition: transform 0.4s ease;}
+
+.step-card:hover .step-icon {transform: rotate(12deg) scale(1.2);}
+
+/* =========================
+   成果區塊互動
+========================= */
+
+.impact-item {transition: transform 0.3s ease, background 0.3s ease;
+  border-radius: 16px;
+  padding: 16px;}
+
+.impact-item:hover {transform: translateX(8px);
+  background: rgba(255, 255, 255, 0.65);}
+
+.impact-icon {transition: transform 0.4s ease;}
+
+.impact-item:hover .impact-icon {transform: scale(1.2) rotate(-8deg);}
+
+/* 數據進場效果 */
+
+.stat strong {display: inline-block;transition: transform 0.3s ease;}
+
+.stat:hover strong {transform: scale(1.12);}
+
+/* 減少動態偏好 */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;}
+
+  .reveal {opacity: 1;transform: none;}
+}
+
+
+/* ================================
+ 散落裝飾貼圖
+================================ */
+
+.how-section {position: relative;overflow: hidden;}
+
+.how-sticker {position: absolute;
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+  animation: stickerFloat 5s ease-in-out infinite;}
+
+/* 左上：稍微傾斜 */
+.sticker-one {
+  top: 30%;
+  left: 3%;
+  width: 95px;
+  transform: rotate(-18deg);
+  animation-delay: 0s;}
+
+/* 右上：位置偏高 */
+.sticker-two {
+  top: 12%;
+  right: 5%;
+  width: 110px;
+  transform: rotate(14deg);
+  animation-delay: 1s;}
+
+/* 左下：靠近卡片下方 */
+.sticker-three {
+  bottom: 8%;
+  left: 9%;
+  width: 85px;
+  transform: rotate(12deg);
+  animation-delay: 2s;}
+
+/* 右下：偏右、稍微傾斜 */
+.sticker-four {
+  bottom: 15%;
+  right: 10%;
+  width: 105px;
+  transform: rotate(-12deg);
+  animation-delay: 0.8s;}
+
+/* 輕微上下浮動 */
+@keyframes stickerFloat {0%, 100% {translate: 0 0;}50% {translate: 0 -12px;}}
+
+/* ================================
+貼圖位置調整
+================================ */
+
+.how-section 
+  {position: relative;
+  overflow: hidden;}
+
+.how-sticker 
+ {position: absolute;
+  height: auto;
+  object-fit: contain;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 1;}
+
+/* 左側上方：紅花 */
+.sticker-one 
+{ width: 160px;
+  top: 10%;
+  left: 3%;
+  transform: rotate(-15deg);}
+
+/* 右側上方：金色星星 */
+.sticker-two 
+{width: 170px;
+  top: 8%;
+  right: 0.5%;
+  transform: rotate(12deg);}
+
+/* 左側下方：鈴鐺 */
+.sticker-three 
+{bottom: -25px;
+  left: 1%;
+  width:180px;
+  transform: rotate(-12deg);}
+
+/* 右側下方：蠟燭 */
+.sticker-four {width: 160px;
+  bottom: 2%;
+  right: 0.5%;
+  transform: rotate(10deg);}
+
+/* 手機版 */
+@media (max-width: 767px) 
+ { .how-sticker {opacity: 0.8;}
+
+  .sticker-one {width: 65px;top: 12%;left: 1%;}
+
+  .sticker-two {width: 70px;top: 7%;right: 1%;}
+
+  .sticker-three {width: 65px;bottom: 1%;left: 1%;}
+
+  .sticker-four {width: 65px;bottom: 1%;right: 1%;}}
+
+
+/* 步驟卡片圖 */
+
+.step-icon {width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F8E2D6;
+  border-radius: 10px;
+  overflow: hidden;}
+
+.step-icon img {width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.35s ease;}
+
+.step-card:hover .step-icon img {transform: scale(1.15) rotate(-5deg);}
+
+.logo-tree {width: 50px;
+  height: 50px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 5px;}
+
+.hero-food-image {width: 250px;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.4s ease;}
+
+.hero-card:hover .hero-food-image {transform: scale(1.1) rotate(-5deg);}
+
+.food-label-title {transform: translateY(-30px);}
+
+.impact-icon {background: transparent !important;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;}
+
+.impact-icon img {width: 100%;
+  height: 100%;
+  object-fit: contain;}
+
+
+/* 左上角品牌圖片 */
+.logo-image {width: 150px;
+  height: auto;
+  display: block;
+  object-fit: contain;}
+
+/* 手機版 */
+@media (max-width: 767px) {
+  .logo-image {width: 125px;}}
+
+
+
+
+/* 餐點市集區域背景 */
+.market-section {position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: #fffaf0;}
+
+/* 淡化的背景圖片 */
+.market-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("images/紅底圖.png");
+background-size: 100% auto;
+background-position: center top;
+background-repeat: repeat-y;
+    background-repeat: no-repeat;
+    opacity: 0.12;
+    z-index: -1;
+    pointer-events: none;}
+
+/* =====================================================
+   近期活動區｜保留原本卡片外觀
+   ===================================================== */
+
+/* ===== 近期活動區背景 ===== */
+
+/* 左側上方：紅花 */
+.sticker-one 
+{ width: 160px;
+  top: 10%;
+  left: 3%;
+  transform: rotate(-15deg);}
+
+/* 右側上方：金色星星 */
+.sticker-two 
+{width: 170px;
+  top: 8%;
+  right: 0.5%;
+  transform: rotate(12deg);}
+  
+.community-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 80px 0 35px;
+  background: #f3e8d6;
+}
+
+/* 淡化的背景圖片 */
+.community-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("images/拐杖底圖.jpg");
+  background-size: 70% auto;
+  background-position: center center;
+  background-repeat: repeat;
+
+  opacity: 0.2;
+  z-index: -1;
+  pointer-events: none;}
+
+.community-heading {text-align: center;
+  margin-bottom: 48px;}
+
+.community-heading h2 {color: #24543d;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  margin: 14px 0;}
+
+.community-heading p {color: #887f70;}
+
+.event-card {height: 100%;
+  padding: 30px;
+  border-radius: 18px;
+  background: #fffdf8;
+  border: 1px solid #e6d9c6;
+  transition: .35s ease;
+  position: relative;}
+
+.event-card:hover {transform: translateY(-9px);
+  box-shadow: 0 18px 35px rgba(58, 73, 51, .12);}
+
+.event-date {display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #b43235;
+  margin-bottom: 25px;}
+
+.event-date strong {font-size: 38px;line-height: 1;}
+
+.event-date span {font-size: 13px;letter-spacing: 2px;}
+
+.event-tag {display: inline-block;
+  background: #f4dfd4;
+  color: #a93637;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 15px;}
+
+.event-card h3 {color: #24543d;
+  font-size: 21px;
+  font-weight: 700;}
+
+.event-card p {color: #887f70;
+  line-height: 1.9;
+  min-height: 58px;}
+
+.event-btn {border: none;
+  background: transparent;
+  color: #b43235;
+  font-weight: 700;
+  padding: 10px 0 0;}
+
+.event-btn:hover {letter-spacing: 1px;}
+
+/* 左側上方：紅花 */
+.sticker-one 
+{ width: 160px;
+  top: 10%;
+  left: 3%;
+  transform: rotate(-15deg);}
+
+/* 右側上方：金色星星 */
+.sticker-two 
+{width: 170px;
+  top: 8%;
+  right: 0.5%;
+  transform: rotate(12deg);}
+
+/* =====================================================
+   手機版調整
+   ===================================================== */
+@media (max-width: 768px) {.community-section {padding: 65px 0;}}
+
+
+/* 活動區域 */
+.events-section {
+    padding: 80px 5%;
+    position: relative;
+    background: transparent;
+}
+
+/* 標題 */
+.events-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.events-heading span {
+    color: var(--christmas-red);
+    letter-spacing: 3px;
+}
+
+.events-heading h2 {
+    color: var(--christmas-green);
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.event-card {
+    position: relative;
+    isolation: isolate;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 65px 45px;
+    min-height: 420px;
+    overflow: visible;
+    z-index: 1;
+}
+
+/* ===== 近期活動：手作聖誕剪貼簿卡片 ===== */
+.community-section{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:100px 0 90px;background:#f3e8d6;
+}
+.community-section:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:url("images/拐杖底圖.jpg");background-size:70% auto;
+  background-position:center;background-repeat:repeat;opacity:.13;
+}
+.community-heading{text-align:center;margin-bottom:55px}
+.community-heading h2{color:#24543d;font-size:clamp(28px,3vw,40px);font-weight:800;margin:14px 0}
+.community-heading p{color:#887f70}
+.heading-spark{display:block;color:#bd9a5a;letter-spacing:8px;margin-top:15px}
+.event-card{
+  height:100%;min-height:390px;position:relative;isolation:isolate;
+  padding:38px 30px 32px;background:#fffdf8;color:#392d27;
+  border:1px solid #e6d8c4;box-shadow:0 12px 28px #604a2b0d;
+  transition:transform .3s ease,box-shadow .3s ease;overflow:hidden;
+}
+.event-card:hover{transform:translateY(-9px) rotate(-1deg);box-shadow:0 20px 38px #604a2b20}
+.event-date{display:flex;align-items:flex-end;gap:9px;color:#b83232;margin-bottom:25px}
+.event-date strong{font-family:Georgia,serif;font-size:54px;line-height:.95}
+.event-date span{font-size:13px;letter-spacing:3px;padding-bottom:5px}
+.event-tag{display:inline-block;background:#f4dfd4;color:#a93637;padding:6px 12px;font-size:12px;margin-bottom:15px}
+.event-card h3{color:#24543d;font-size:21px;font-weight:800;line-height:1.5}
+.event-card p{color:#887f70;font-size:14px;line-height:1.9;min-height:78px}
+.event-register-btn{display:inline-flex;align-items:center;gap:18px;color:#b83232;text-decoration:none;font-weight:800;border-bottom:1px solid #b83232;padding:9px 0;transition:.2s}
+.event-register-btn:hover{color:#24543d;border-color:#24543d;gap:25px}
+.card-bottom-note{position:absolute;left:30px;bottom:17px;color:#b6a58c;font-size:9px;letter-spacing:2px}
+.card-deco{position:absolute;right:22px;top:16px;color:#d6b46f;font-size:34px}
+.event-cloud{
+  border:0;border-radius:30px 30px 24px 24px;
+  filter:drop-shadow(0 8px 12px #604a2b0b);
+}
+.event-cloud:before{
+  content:"";position:absolute;z-index:-1;inset:0;background:#fffdf8;
+  border-radius:42% 45% 8% 8% / 13% 13% 5% 5%;
+}
+.event-cloud .event-date{margin-top:15px}
+.event-stamp{
+  border:0;outline:1px solid #d9c8ad;outline-offset:-8px;
+  background:#fffaf0;padding:45px 35px 32px;
+}
+.event-stamp:before,.event-stamp:after{
+  content:"";position:absolute;top:0;bottom:0;width:13px;
+  background:radial-gradient(circle at center,#f3e8d6 4px,transparent 4.5px);
+  background-size:13px 18px;z-index:2;
+}
+.event-stamp:before{left:0}.event-stamp:after{right:0}
+.event-stamp .stamp-hole{display:none}
+.event-tree{
+  border:0;border-radius:0;background:#e9efdf;
+  clip-path:polygon(50% 0,62% 12%,57% 12%,73% 29%,66% 29%,84% 49%,75% 49%,94% 70%,83% 70%,100% 91%,0 91%,17% 70%,6% 70%,25% 49%,16% 49%,34% 29%,27% 29%,43% 12%,38% 12%);
+  padding:85px 34px 50px;
+}
+.event-tree:before{content:"";position:absolute;z-index:-1;inset:0;background:#e9efdf}
+.event-tree .tree-star{position:absolute;top:42px;left:50%;transform:translateX(-50%);color:#c59b42;font-size:35px}
+.event-tree .event-date{margin-bottom:16px}
+.event-tree .event-tag{background:#f7e0d8}
+.event-tree .card-bottom-note{bottom:45px;left:50%;transform:translateX(-50%);white-space:nowrap}
+@media(max-width:767px){
+ .community-section{padding:70px 0}
+ .event-card{min-height:330px}
+ .event-tree{clip-path:none;border-radius:18px}
+ .event-cloud:before{border-radius:35px}
+}
+
+/* =====================================
+   近期活動｜統一復古郵票造型
+===================================== */
+
+.community-section .event-card {
+    position: relative;
+    isolation: isolate;
+
+    height: 100%;
+    min-height: 390px;
+
+    padding: 38px 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #fffdf5;
+    border: none;
+    border-radius: 0;
+
+    /* 郵票鋸齒邊緣 */
+    clip-path: polygon(
+        0% 3%, 3% 3%, 3% 0%,
+        7% 0%, 7% 3%, 11% 3%,
+        11% 0%, 15% 0%, 15% 3%,
+        19% 3%, 19% 0%, 23% 0%,
+        23% 3%, 27% 3%, 27% 0%,
+        31% 0%, 31% 3%, 35% 3%,
+        35% 0%, 39% 0%, 39% 3%,
+        43% 3%, 43% 0%, 47% 0%,
+        47% 3%, 51% 3%, 51% 0%,
+        55% 0%, 55% 3%, 59% 3%,
+        59% 0%, 63% 0%, 63% 3%,
+        67% 3%, 67% 0%, 71% 0%,
+        71% 3%, 75% 3%, 75% 0%,
+        79% 0%, 79% 3%, 83% 3%,
+        83% 0%, 87% 0%, 87% 3%,
+        91% 3%, 91% 0%, 95% 0%,
+        95% 3%, 100% 3%,
+
+        100% 97%, 95% 97%, 95% 100%,
+        91% 100%, 91% 97%, 87% 97%,
+        87% 100%, 83% 100%, 83% 97%,
+        79% 97%, 79% 100%, 75% 100%,
+        75% 97%, 71% 97%, 71% 100%,
+        67% 100%, 67% 97%, 63% 97%,
+        63% 100%, 59% 100%, 59% 97%,
+        55% 97%, 55% 100%, 51% 100%,
+        51% 97%, 47% 97%, 47% 100%,
+        43% 100%, 43% 97%, 39% 97%,
+        39% 100%, 35% 100%, 35% 97%,
+        31% 97%, 31% 100%, 27% 100%,
+        27% 97%, 23% 97%, 23% 100%,
+        19% 100%, 19% 97%, 15% 97%,
+        15% 100%, 11% 100%, 11% 97%,
+        7% 97%, 7% 100%, 3% 100%,
+        3% 97%, 0% 97%
+    );
+
+    box-shadow: 0 8px 25px rgba(75, 59, 38, 0.1);
+
+    transition: transform .35s ease,
+                filter .35s ease;
+}
+
+/* 郵票內框 */
+.community-section .event-card::before {
+    content: "";
+    position: absolute;
+    inset: 13px;
+
+    border: 1px dashed #cbbda6;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* 滑鼠效果 */
+.community-section .event-card:hover {
+    transform: translateY(-8px) rotate(-1deg);
+    filter: drop-shadow(0 12px 10px rgba(65, 55, 40, 0.15));
+}
+
+/* 日期 */
+.community-section .event-date {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+
+    color: #b43235;
+    margin: 12px 0 25px;
+}
+
+.community-section .event-date strong {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.community-section .event-date span {
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+/* 活動標籤 */
+.community-section .event-tag {
+    display: inline-block;
+    align-self: flex-start;
+
+    background: #f4dfd4;
+    color: #a93637;
+
+    padding: 6px 14px;
+    border-radius: 20px;
+
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+/* 活動標題 */
+.community-section .event-card h3 {
+    color: #24543d;
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+/* 活動介紹 */
+.community-section .event-card p {
+    color: #887f70;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+/* 報名按鈕 */
+.community-section .event-register-btn {
+    margin-top: auto;
+    align-self: flex-start;
+
+    color: #b43235;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+.community-section .event-register-btn:hover {
+    color: #24543d;
+    letter-spacing: 1px;
+
+}
+
+
+/* 手機版 */
+@media (max-width: 767px) {
+    .community-section .event-card {
+        min-height: 340px;
+        padding: 35px 28px;
+    }
+}
+
+
+
+
+
