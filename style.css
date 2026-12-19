@@ -1339,13 +1339,25 @@ p, li, a, span, label {
     }
 }
 
-/* 手機版隱藏雪花裝飾 */
+/* 手機版強制使用 Noto Serif TC 明體 */
+
 @media screen and (max-width: 767px) {
-    .snowflake,
-    .snowflake-image,
-    .snowflake-decoration {
-        display: none !important;
+
+    html,
+    body,
+    body *,
+    button,
+    input,
+    textarea,
+    select {
+        font-family: "Noto Serif TC", serif !important;
     }
+
+    h1, h2, h3, h4, h5, h6,
+    p, span, a, label {
+        font-family: "Noto Serif TC", serif !important;
+    }
+
 }
 
 
