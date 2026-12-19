@@ -233,7 +233,7 @@ footer { background: #EDE0CC; border-top: 1px solid #DCCBB4; }
 
 .floating-tag {animation: gentleFloat 4s ease-in-out infinite;}
 
-.tag-bottom {nimation-delay: 1s;}
+.tag-bottom {animation-delay: 1s;}
 
 @keyframes gentleFloat {0%, 100% {transform: translateY(0);}
   50% {transform: translateY(-9px);}}
@@ -514,7 +514,7 @@ background-repeat: repeat-y;
   top: 8%;
   right: 0.5%;
   transform: rotate(12deg);}
-  
+
 .community-section {
   position: relative;
   isolation: isolate;
@@ -879,6 +879,388 @@ background-repeat: repeat-y;
         padding: 35px 28px;
     }
 }
+
+/* =====================================================
+   剩但快樂！｜手機版專用 CSS
+   用途：只覆蓋手機畫面，不改動桌機版樣式
+   建議：在原本 style.css 後面載入本檔
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;800;900&display=swap');
+
+@media screen and (max-width: 767px) {
+
+  /* ---------- 全站基本設定 ---------- */
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body,
+  button,
+  input,
+  textarea,
+  select {
+    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
+  }
+
+  body {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
+    letter-spacing: .01em !important;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  p {
+    line-height: 1.95;
+    letter-spacing: .01em;
+  }
+
+  /* ---------- 首頁 Hero ---------- */
+  .hero {
+    padding: 58px 0 45px;
+  }
+
+  .hero-visual {
+    height: 315px;
+    margin-top: 5px;
+  }
+
+  .sun-shape {
+    width: 260px;
+    height: 260px;
+  }
+
+  .card-main {
+    height: 230px;
+  }
+
+  .food-illustration {
+    font-size: 90px;
+  }
+
+  .tag-top {
+    right: 0;
+    top: 8px;
+  }
+
+  .tag-bottom {
+    bottom: 12px;
+  }
+
+  /* ---------- 隱藏手機版不需要的雪花／星號 ---------- */
+  .hero-note .note-icon,
+  .leaf-two,
+  .snowflake,
+  .snowflake-icon,
+  .snowflake-image,
+  .snowflake-decoration,
+  .snowflake-sticker,
+  .snowflake-emoji {
+    display: none !important;
+  }
+
+  /* 報名頁標題區用 CSS 偽元素做出的雪花也隱藏 */
+  body:has(.register-wrap) .hero::before,
+  body:has(.register-wrap) .hero::after {
+    content: none !important;
+    display: none !important;
+  }
+
+  /* ---------- 一般內容區 ---------- */
+  .section {
+    padding: 65px 0;
+  }
+
+  .market-tools {
+    align-items: stretch;
+  }
+
+  .filter-list {
+    gap: 6px;
+  }
+
+  .filter-btn {
+    padding: 8px 11px;
+  }
+
+  .quick-stats .stat strong {
+    font-size: 1.35rem;
+  }
+
+  .quick-stats .stat small {
+    font-size: .65rem;
+  }
+
+  .impact-board {
+    padding: 18px;
+  }
+
+  .cta-box {
+    padding: 28px;
+    display: block;
+  }
+
+  .cta-box .btn {
+    margin-top: 22px;
+  }
+
+  .footer-copy {
+    text-align: left;
+  }
+
+  /* ---------- 首頁理念區：貼圖不遮字 ---------- */
+  .how-section {
+    padding-top: 58px;
+    padding-bottom: 58px;
+  }
+
+  .how-section > .how-sticker,
+  .how-section .how-sticker {
+    display: none !important;
+  }
+
+  .how-section .section-heading {
+    position: relative;
+    z-index: 2;
+    padding: 0 4px;
+    margin-bottom: 30px !important;
+  }
+
+  .how-section .section-heading h2 {
+    font-size: 27px;
+    line-height: 1.55;
+    margin-bottom: 12px;
+  }
+
+  .how-section .section-heading p {
+    font-size: 14px;
+    line-height: 1.95;
+  }
+
+  .how-section .step-card {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ---------- 首頁近期活動：標題 ---------- */
+  .community-section {
+    padding: 58px 0 65px;
+  }
+
+  .community-section > .how-sticker,
+  .community-section .how-sticker {
+    display: none !important;
+  }
+
+  .community-section .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .community-heading {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 32px;
+    padding: 0 4px;
+    text-align: center;
+  }
+
+  .community-heading h2 {
+    font-size: 27px;
+    line-height: 1.55;
+    margin: 12px 0;
+  }
+
+  .community-heading p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  /* ---------- 首頁三張活動卡片：統一郵票造型 ---------- */
+  .community-section .row {
+    row-gap: 20px;
+  }
+
+  .community-section .row > [class*="col-"] {
+    width: 100%;
+  }
+
+  .community-section .event-card {
+    position: relative;
+    min-height: 340px;
+    height: 100%;
+    padding: 34px 27px 30px;
+    background: #FFFDF8 !important;
+    background-color: #FFFDF8 !important;
+    background-image: none !important;
+    clip-path: polygon(
+      0 2%, 4% 2%, 4% 0, 10% 0, 10% 2%, 16% 2%, 16% 0, 22% 0, 22% 2%,
+      28% 2%, 28% 0, 34% 0, 34% 2%, 40% 2%, 40% 0, 46% 0, 46% 2%,
+      52% 2%, 52% 0, 58% 0, 58% 2%, 64% 2%, 64% 0, 70% 0, 70% 2%,
+      76% 2%, 76% 0, 82% 0, 82% 2%, 88% 2%, 88% 0, 94% 0, 94% 2%, 100% 2%,
+      100% 98%, 94% 98%, 94% 100%, 88% 100%, 88% 98%, 82% 98%, 82% 100%,
+      76% 100%, 76% 98%, 70% 98%, 70% 100%, 64% 100%, 64% 98%, 58% 98%,
+      58% 100%, 52% 100%, 52% 98%, 46% 98%, 46% 100%, 40% 100%, 40% 98%,
+      34% 98%, 34% 100%, 28% 100%, 28% 98%, 22% 98%, 22% 100%, 16% 100%,
+      16% 98%, 10% 98%, 10% 100%, 4% 100%, 4% 98%, 0 98%
+    );
+  }
+
+  .community-section .event-card::before {
+    inset: 12px;
+  }
+
+  .community-section .event-date {
+    margin: 8px 0 22px;
+  }
+
+  .community-section .event-date strong {
+    font-size: 46px;
+  }
+
+  .community-section .event-card h3 {
+    font-size: 21px;
+    line-height: 1.55;
+  }
+
+  .community-section .event-card p {
+    font-size: 14px;
+    line-height: 1.95;
+  }
+
+  /* ---------- 商品列表：手機單欄 ---------- */
+  #productGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .food-photo {
+    height: 230px;
+  }
+
+  /* ---------- 導覽列 Logo ---------- */
+  .logo-image {
+    width: 125px;
+    max-width: 42vw;
+  }
+
+  /* ---------- 報名頁：只調整手機，不影響首頁 ---------- */
+  body:has(.register-wrap) .hero {
+    padding: 48px 18px 38px;
+    text-align: center;
+  }
+
+  body:has(.register-wrap) .main-title {
+    max-width: 100%;
+    margin: 12px auto;
+    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
+    font-size: clamp(25px, 7vw, 31px);
+    font-weight: 800;
+    line-height: 1.55;
+    letter-spacing: 0 !important;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+
+  body:has(.register-wrap) .subtitle {
+    max-width: 32em;
+    margin: 0 auto;
+    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  body:has(.register-wrap) .register-wrap {
+    padding-left: 14px;
+    padding-right: 14px;
+    margin-bottom: 48px;
+  }
+
+  body:has(.register-wrap) .form-card {
+    padding: 24px 17px;
+  }
+
+  body:has(.register-wrap) .form-card::before {
+    inset: 7px;
+  }
+
+  body:has(.register-wrap) .section-heading {
+    align-items: center;
+    gap: 10px;
+    font-size: 19px;
+    line-height: 1.5;
+  }
+
+  body:has(.register-wrap) .section-heading small {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  body:has(.register-wrap) .event-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  body:has(.register-wrap) .event-option {
+    min-height: 0;
+    padding: 22px 18px;
+  }
+
+  body:has(.register-wrap) .event-name {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  body:has(.register-wrap) .event-desc {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  /* 表單欄位避免手機輸入時版面超出 */
+  body:has(.register-wrap) input,
+  body:has(.register-wrap) textarea,
+  body:has(.register-wrap) select {
+    max-width: 100%;
+    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
+  }
+}
+
+/* 小尺寸手機：再微調留白與卡片 */
+@media screen and (max-width: 380px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .community-section .event-card {
+    padding-left: 23px;
+    padding-right: 23px;
+  }
+
+  .community-heading h2,
+  .how-section .section-heading h2 {
+    font-size: 24px;
+  }
+
+  body:has(.register-wrap) .main-title {
+    font-size: 25px;
+  }
+}
+
+
 
 
 
