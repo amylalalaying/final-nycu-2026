@@ -1260,6 +1260,94 @@ background-repeat: repeat-y;
   }
 }
 
+/* ==================================
+   全站統一字體：Noto Serif TC
+================================== */
+
+body,
+button,
+input,
+textarea,
+select {
+    font-family: 'Noto Serif TC',
+                 'Songti TC',
+                 'Noto Serif CJK TC',
+                 'PMingLiU',
+                 serif !important;
+}
+
+/* 全站標題 */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Serif TC',
+                 'Songti TC',
+                 serif !important;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* 內文 */
+p, li, a, span, label {
+    font-family: 'Noto Serif TC',
+                 'Songti TC',
+                 serif;
+}
+
+/* 報名頁標題 */
+.register-heading h1 {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* 報名頁內文 */
+.register-heading p {
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+/* 活動卡片 */
+.event-card h3 {
+    font-weight: 700;
+}
+
+.event-card p {
+    font-weight: 400;
+    line-height: 2;
+}
+
+/* 手機版字體 */
+@media (max-width: 767px) {
+
+    body {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    h1, h2 {
+        letter-spacing: 1px;
+        line-height: 1.5;
+    }
+
+    h3 {
+        letter-spacing: 0.5px;
+        line-height: 1.6;
+    }
+
+    p {
+        letter-spacing: 0.5px;
+        line-height: 2;
+    }
+}
+
+/* 手機版隱藏雪花裝飾 */
+@media screen and (max-width: 767px) {
+    .snowflake,
+    .snowflake-image,
+    .snowflake-decoration {
+        display: none !important;
+    }
+}
+
 
 
 
