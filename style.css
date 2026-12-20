@@ -1439,15 +1439,21 @@ p, li, a, span, label {font-family: 'Noto Serif TC','Songti TC',serif;}
     line-height: 0;
     pointer-events: none;}
 
-.christmas-divider img {
-    display: block;
+.christmas-divider img {display: block;
     width: 100%;
-    height: auto;
-}
-
-/* 手機版 */
-@media (max-width: 768px) {
-    .christmas-divider {
-        top: 65px;}}
+    height: auto;}
 
 
+/* 合作表單顯示在聖誕燈串前面 */
+#partnerModal {z-index: 1200 !important;}
+
+.modal-backdrop {z-index: 1150 !important;}
+
+/* 購物袋側邊欄顯示在聖誕燈串前面 */
+.cart-sidebar {z-index: 1200 !important;}
+
+/* 購物袋背景遮罩 */
+.cart-overlay {z-index: 1150 !important;}
+
+/* 手機版隱藏聖誕燈串 */
+@media (max-width: 768px) {.christmas-divider {display: none !important;}}
