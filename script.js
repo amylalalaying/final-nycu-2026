@@ -68,8 +68,7 @@ const products = [
     time: "今日 18:00 前取餐",
     image: "images/點心.jpg",
     badge: "最後 2 份",
-    desc: "當日甜點組合，適合與朋友一起分享。"}
-]
+    desc: "當日甜點組合，適合與朋友一起分享。"}]
 let activeCategory = "全部";
 let cart = [];
 
@@ -89,8 +88,7 @@ function renderProducts(){
             src="${p.image || ''}"
             alt="${p.name}"
             loading="lazy"
-            onerror="this.classList.add('image-unavailable'); this.removeAttribute('src');"
-          >
+            onerror="this.classList.add('image-unavailable'); this.removeAttribute('src');">
           <span class="food-badge">${p.badge}</span>
           <span class="food-remaining">剩餘 ${p.remaining} 份</span>
         </div>
@@ -100,69 +98,55 @@ function renderProducts(){
           <div class="food-meta">◷ ${p.time}</div>
           <div class="price-row"><div><span class="price-now">${money(p.price)}</span><span class="price-old">${money(p.original)}</span></div>
           <button class="add-btn" aria-label="加入${p.name}" onclick="addToCart(${p.id})">＋</button></div>
-        </div>
-      </article>
-    </div>`).join("");
-  document.getElementById("emptyState").classList.toggle("d-none", filtered.length !== 0);
-}
+          </div>
+          </article>
+          </div>`).join("");document.getElementById("emptyState").classList.toggle("d-none", filtered.length !== 0);}
 
-function showToast(message){
-  document.getElementById("toastMessage").textContent = message;
-  bootstrap.Toast.getOrCreateInstance(document.getElementById("liveToast")).show();
-}
+function showToast(message){document.getElementById("toastMessage").textContent = message;
+  bootstrap.Toast.getOrCreateInstance(document.getElementById("liveToast")).show();}
 function addToCart(id){
   const product = products.find(p => p.id === id);
   const existing = cart.find(item => item.id === id);
   if(existing) existing.qty++;
   else cart.push({...product,qty:1});
-  renderCart(); showToast(`「${product.name}」已加入購物袋！`);
-}
-function changeQty(id,delta){
-  const item = cart.find(p => p.id === id);
+  renderCart(); showToast(`「${product.name}」已加入購物袋！`);}
+function changeQty(id,delta){const item = cart.find(p => p.id === id);
   if(!item) return;
   item.qty += delta;
   if(item.qty <= 0) cart = cart.filter(p => p.id !== id);
-  renderCart();
-}
+  renderCart();}
+
 function removeItem(id){cart = cart.filter(p => p.id !== id);renderCart();}
 function subtotal(){return cart.reduce((sum,item)=>sum+item.price*item.qty,0);}
-function renderCart(){
-  const count = cart.reduce((sum,item)=>sum+item.qty,0);
+function renderCart(){const count = cart.reduce((sum,item)=>sum+item.qty,0);
   document.getElementById("cartCount").textContent = count;
   const container = document.getElementById("cartItems");
-  if(!cart.length){
-    container.innerHTML = `<div class="empty-cart"><div>🧺</div><strong>購物袋還是空的</strong><p class="small mt-2">去惜食市集找找今天的好食物吧！</p></div>`;
-  }else{
+  if(!cart.length){container.innerHTML = `<div class="empty-cart"><div>🧺</div><strong>購物袋還是空的</strong><p class="small mt-2">去惜食市集找找今天的好食物吧！</p></div>`;}else{
     container.innerHTML = cart.map(item=>`<div class="cart-line">
       <div class="cart-emoji"><img src="${item.image || ''}" alt="${item.name}" onerror="this.style.display='none'"></div><div class="cart-line-info">
       <strong>${item.name}</strong><small>${money(item.price)} / 份</small>
       <div class="qty-controls"><button onclick="changeQty(${item.id},-1)" aria-label="減少數量">−</button><span>${item.qty}</span><button onclick="changeQty(${item.id},1)" aria-label="增加數量">＋</button><button class="remove-btn ms-2" onclick="removeItem(${item.id})">移除</button></div>
-      </div><strong>${money(item.price*item.qty)}</strong></div>`).join("");
-  }
+      </div><strong>${money(item.price*item.qty)}</strong></div>`).join("");}
   document.getElementById("cartSubtotal").textContent = money(subtotal());
   const fee = cart.length ? 0 : 0;
   document.getElementById("deliveryFee").textContent = money(fee);
-  document.getElementById("cartTotal").textContent = money(subtotal()+fee);
-}
+  document.getElementById("cartTotal").textContent = money(subtotal()+fee);}
 function updateCheckoutTotal(){
   const fee = Number(document.getElementById("pickupMethod").value);
   const donation = document.getElementById("donateCheck").checked ? 20 : 0;
-  document.getElementById("checkoutTotal").textContent = money(subtotal()+fee+donation);
-}
+  document.getElementById("checkoutTotal").textContent = money(subtotal()+fee+donation);}
 
 document.getElementById("filterList").addEventListener("click",e=>{
   const btn=e.target.closest("[data-category]"); if(!btn)return;
   activeCategory=btn.dataset.category;
   document.querySelectorAll(".filter-btn").forEach(b=>b.classList.toggle("active",b===btn));
-  renderProducts();
-});
+  renderProducts();});
 document.getElementById("searchInput").addEventListener("input",renderProducts);
 document.getElementById("openCart").addEventListener("click",()=>bootstrap.Offcanvas.getOrCreateInstance(document.getElementById("cartPanel")).show());
 document.getElementById("checkoutBtn").addEventListener("click",()=>{
   if(!cart.length){showToast("購物袋目前沒有餐點喔！");return;}
   bootstrap.Offcanvas.getOrCreateInstance(document.getElementById("cartPanel")).hide();
-  updateCheckoutTotal(); bootstrap.Modal.getOrCreateInstance(document.getElementById("checkoutModal")).show();
-});
+  updateCheckoutTotal(); bootstrap.Modal.getOrCreateInstance(document.getElementById("checkoutModal")).show();});
 document.getElementById("pickupMethod").addEventListener("change",updateCheckoutTotal);
 document.getElementById("donateCheck").addEventListener("change",updateCheckoutTotal);
 document.getElementById("confirmOrder").addEventListener("click",()=>{
@@ -172,12 +156,10 @@ document.getElementById("confirmOrder").addEventListener("click",()=>{
   const orderNo="FS"+Math.floor(100000+Math.random()*900000);
   bootstrap.Modal.getOrCreateInstance(document.getElementById("checkoutModal")).hide();
   cart=[];renderCart();document.getElementById("customerName").value="";document.getElementById("donateCheck").checked=false;
-  showToast(`預訂成功！訂單編號 ${orderNo}。這是前端展示，不會實際成立訂單。`);
-});
+  showToast(`預訂成功！訂單編號 ${orderNo}。這是前端展示，不會實際成立訂單。`);});
 document.getElementById("partnerForm").addEventListener("submit",e=>{
   e.preventDefault();bootstrap.Modal.getOrCreateInstance(document.getElementById("partnerModal")).hide();
-  e.target.reset();showToast("已收到合作意願！（展示版不會實際傳送資料）");
-});
+  e.target.reset();showToast("已收到合作意願！（展示版不會實際傳送資料）");});
 renderProducts();renderCart();
 
 
@@ -200,43 +182,27 @@ if (heroCard && window.matchMedia("(hover: hover)").matches) {
     const rotateY = (x - centerX) / 20;
     const rotateX = (centerY - y) / 20;
 
-    heroCard.style.transform =
-      `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
-  });
+    heroCard.style.transform =`perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`; });
 
-  heroCard.addEventListener("mouseleave", () => {
-    heroCard.style.transform =
-      "perspective(800px) rotateX(0deg) rotateY(0deg)";
-  });
-}
+  heroCard.addEventListener("mouseleave", () => {heroCard.style.transform =
+      "perspective(800px) rotateX(0deg) rotateY(0deg)";});}
 
 
 /* =========================
    2. 滾動進場動畫
 ========================= */
 
-const revealElements = document.querySelectorAll(
-  ".section-heading, .step-card, .impact-item, .cta-box"
-);
+const revealElements = document.querySelectorAll(".section-heading, .step-card, .impact-item, .cta-box");
 
-revealElements.forEach((element) => {
-  element.classList.add("reveal");
-});
+revealElements.forEach((element) => {element.classList.add("reveal");});
 
 const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("show");
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, {
-  threshold: 0.15
-});
+  entries.forEach((entry) => {if (entry.isIntersecting) {
+  entry.target.classList.add("show");
+  revealObserver.unobserve(entry.target);}});}, 
+  {threshold: 0.15});
 
-revealElements.forEach((element) => {
-  revealObserver.observe(element);
-});
+revealElements.forEach((element) => {revealObserver.observe(element);});
 
 
 /* =========================
@@ -245,9 +211,7 @@ revealElements.forEach((element) => {
 
 const statNumbers = document.querySelectorAll(".stat strong");
 
-const statObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (!entry.isIntersecting) return;
+const statObserver = new IntersectionObserver((entries) => { entries.forEach((entry) => {if (!entry.isIntersecting) return;
 
     const element = entry.target;
     const textNode = Array.from(element.childNodes)
@@ -255,10 +219,7 @@ const statObserver = new IntersectionObserver((entries) => {
 
     if (!textNode || element.dataset.counted) return;
 
-    const target = parseInt(
-      textNode.textContent.replace(/,/g, ""),
-      10
-    );
+    const target = parseInt(textNode.textContent.replace(/,/g, ""),10);
 
     if (isNaN(target)) return;
 
@@ -269,33 +230,21 @@ const statObserver = new IntersectionObserver((entries) => {
 
     function updateNumber(now) {
       const progress = Math.min(
-        (now - startTime) / duration,
-        1
-      );
+        (now - startTime) / duration,1);
 
       const eased = 1 - Math.pow(1 - progress, 3);
       const current = Math.floor(target * eased);
 
       textNode.textContent = current.toLocaleString("en-US");
 
-      if (progress < 1) {
-        requestAnimationFrame(updateNumber);
-      }
-    }
+      if (progress < 1) {requestAnimationFrame(updateNumber);}}
 
     requestAnimationFrame(updateNumber);
-    statObserver.unobserve(element);
-  });
-}, {
-  threshold: 0.6
-});
+    statObserver.unobserve(element);});}, {threshold: 0.6});
 
 statNumbers.forEach((element, index) => {
   // 5–7 折是區間，不進行數字計數
-  if (index !== 1) {
-    statObserver.observe(element);
-  }
-});
+  if (index !== 1) {statObserver.observe(element);}});
 
 
 /* =========================
@@ -309,35 +258,27 @@ document.querySelectorAll(".leaf").forEach((leaf) => {
     leaf.animate([
       { transform: "rotate(0deg) scale(1)" },
       { transform: "rotate(180deg) scale(1.5)" },
-      { transform: "rotate(360deg) scale(1)" }
-    ], {
-      duration: 650,
-      easing: "ease-in-out"
-    });
-  });
-});
+      { transform: "rotate(360deg) scale(1)" }], 
+      {duration: 650,
+      easing: "ease-in-out"}); });});
 
 
 /* ===== 活動報名互動 ===== */
 document.querySelectorAll(".event-btn").forEach(button => {
-  button.addEventListener("click", () => {
-    const eventName = button.dataset.event;
+  button.addEventListener("click", () => {const eventName = button.dataset.event;
 
     if (button.dataset.joined === "true") {
       button.textContent = "我要參加 →";
-      button.dataset.joined = "false";
-    } else {
-      button.textContent = "✓ 已登記參加";
-      button.dataset.joined = "true";
-    }
-  });
-});
+      button.dataset.joined = "false";} 
+    else {button.textContent = "✓ 已登記參加";
+      button.dataset.joined = "true"; }});});
 
-/* ===== 留言牆 ===== */
+/* ===== 留言牆(x) ===== */
 const wishForm = document.getElementById("wishForm");
 const wishWall = document.getElementById("wishWall");
 const wishCount = document.getElementById("wishCount");
 
+if (wishForm && wishWall && wishCount) {
 let wishes = JSON.parse(localStorage.getItem("goodFoodWishes") || "[]");
 
 function renderWishes() {
@@ -380,14 +321,11 @@ function renderWishes() {
         (wishes[wishes.length - 1 - index].likes || 0) + 1;
 
       localStorage.setItem("goodFoodWishes", JSON.stringify(wishes));
-      renderWishes();
-    });
+      renderWishes(); });
 
     footer.append(name, like);
     card.append(type, message, footer);
-    wishWall.appendChild(card);
-  });
-}
+    wishWall.appendChild(card);});}
 
 wishForm.addEventListener("submit", event => {
   event.preventDefault();
@@ -402,8 +340,7 @@ wishForm.addEventListener("submit", event => {
     name,
     type,
     message,
-    likes: 0
-  });
+    likes: 0 });
 
   localStorage.setItem("goodFoodWishes", JSON.stringify(wishes));
 
@@ -415,9 +352,7 @@ wishForm.addEventListener("submit", event => {
   submitButton.textContent = "✓ 留言成功！";
 
   setTimeout(() => {
-    submitButton.textContent = originalText;
-  }, 1800);
-});
+    submitButton.textContent = originalText;}, 1800);});
 
 renderWishes();
-
+}

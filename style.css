@@ -308,8 +308,7 @@ footer { background: #EDE0CC; border-top: 1px solid #DCCBB4; }
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;}
 
-  .reveal {opacity: 1;transform: none;}
-}
+  .reveal {opacity: 1;transform: none;}}
 
 
 /* ================================
@@ -522,12 +521,11 @@ background-repeat: repeat-y;
   isolation: isolate;
   overflow: hidden;
   padding: 80px 0 35px;
-  background: #f3e8d6;
-}
+  background: #f3e8d6;}
 
 /* 淡化的背景圖片 */
-.community-section::before {
-  content: "";
+.community-section::before 
+{ content: "";
   position: absolute;
   inset: 0;
 
@@ -616,31 +614,24 @@ background-repeat: repeat-y;
 
 
 /* 活動區域 */
-.events-section {
-    padding: 80px 5%;
+.events-section 
+ {  padding: 80px 5%;
     position: relative;
-    background: transparent;
-}
+    background: transparent;}
 
 /* 標題 */
-.events-heading {
-    text-align: center;
-    margin-bottom: 65px;
-}
+.events-heading 
+{   text-align: center;
+    margin-bottom: 65px;}
 
-.events-heading span {
-    color: var(--christmas-red);
-    letter-spacing: 3px;
-}
+.events-heading span {color: var(--christmas-red);
+    letter-spacing: 3px;}
 
-.events-heading h2 {
-    color: var(--christmas-green);
+.events-heading h2 {color: var(--christmas-green);
     font-size: 36px;
-    margin: 15px 0;
-}
+    margin: 15px 0;}
 
-.event-card {
-    position: relative;
+.event-card {position: relative;
     isolation: isolate;
     background: transparent;
     border: none;
@@ -648,19 +639,15 @@ background-repeat: repeat-y;
     padding: 65px 45px;
     min-height: 420px;
     overflow: visible;
-    z-index: 1;
-}
+    z-index: 1;}
 
 /* ===== 近期活動：手作聖誕剪貼簿卡片 ===== */
-.community-section{
-  position:relative;isolation:isolate;overflow:hidden;
-  padding:100px 0 90px;background:#f3e8d6;
-}
-.community-section:before{
-  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+.community-section{position:relative;isolation:isolate;overflow:hidden;
+  padding:100px 0 90px;background:#f3e8d6;}
+
+  .community-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
   background-image:url("images/拐杖底圖.jpg");background-size:70% auto;
-  background-position:center;background-repeat:repeat;opacity:.13;
-}
+  background-position:center;background-repeat:repeat;opacity:.13;}
 .community-heading{text-align:center;margin-bottom:55px}
 .community-heading h2{color:#24543d;font-size:clamp(28px,3vw,40px);font-weight:800;margin:14px 0}
 .community-heading p{color:#887f70}
@@ -669,8 +656,7 @@ background-repeat: repeat-y;
   height:100%;min-height:390px;position:relative;isolation:isolate;
   padding:38px 30px 32px;background:#fffdf8;color:#392d27;
   border:1px solid #e6d8c4;box-shadow:0 12px 28px #604a2b0d;
-  transition:transform .3s ease,box-shadow .3s ease;overflow:hidden;
-}
+  transition:transform .3s ease,box-shadow .3s ease;overflow:hidden;}
 .event-card:hover{transform:translateY(-9px) rotate(-1deg);box-shadow:0 20px 38px #604a2b20}
 .event-date{display:flex;align-items:flex-end;gap:9px;color:#b83232;margin-bottom:25px}
 .event-date strong{font-family:Georgia,serif;font-size:54px;line-height:.95}
@@ -682,31 +668,25 @@ background-repeat: repeat-y;
 .event-register-btn:hover{color:#24543d;border-color:#24543d;gap:25px}
 .card-bottom-note{position:absolute;left:30px;bottom:17px;color:#b6a58c;font-size:9px;letter-spacing:2px}
 .card-deco{position:absolute;right:22px;top:16px;color:#d6b46f;font-size:34px}
-.event-cloud{
-  border:0;border-radius:30px 30px 24px 24px;
-  filter:drop-shadow(0 8px 12px #604a2b0b);
-}
-.event-cloud:before{
-  content:"";position:absolute;z-index:-1;inset:0;background:#fffdf8;
-  border-radius:42% 45% 8% 8% / 13% 13% 5% 5%;
-}
+.event-cloud
+{border:0;border-radius:30px 30px 24px 24px;
+  filter:drop-shadow(0 8px 12px #604a2b0b);}
+.event-cloud:before
+{content:"";position:absolute;z-index:-1;inset:0;background:#fffdf8;
+  border-radius:42% 45% 8% 8% / 13% 13% 5% 5%;}
 .event-cloud .event-date{margin-top:15px}
-.event-stamp{
-  border:0;outline:1px solid #d9c8ad;outline-offset:-8px;
-  background:#fffaf0;padding:45px 35px 32px;
-}
+.event-stamp
+{order:0;outline:1px solid #d9c8ad;outline-offset:-8px;
+  background:#fffaf0;padding:45px 35px 32px;}
 .event-stamp:before,.event-stamp:after{
   content:"";position:absolute;top:0;bottom:0;width:13px;
   background:radial-gradient(circle at center,#f3e8d6 4px,transparent 4.5px);
-  background-size:13px 18px;z-index:2;
-}
+  background-size:13px 18px;z-index:2;}
 .event-stamp:before{left:0}.event-stamp:after{right:0}
 .event-stamp .stamp-hole{display:none}
-.event-tree{
-  border:0;border-radius:0;background:#e9efdf;
+.event-tree{border:0;border-radius:0;background:#e9efdf;
   clip-path:polygon(50% 0,62% 12%,57% 12%,73% 29%,66% 29%,84% 49%,75% 49%,94% 70%,83% 70%,100% 91%,0 91%,17% 70%,6% 70%,25% 49%,16% 49%,34% 29%,27% 29%,43% 12%,38% 12%);
-  padding:85px 34px 50px;
-}
+  padding:85px 34px 50px;}
 .event-tree:before{content:"";position:absolute;z-index:-1;inset:0;background:#e9efdf}
 .event-tree .tree-star{position:absolute;top:42px;left:50%;transform:translateX(-50%);color:#c59b42;font-size:35px}
 .event-tree .event-date{margin-bottom:16px}
@@ -716,30 +696,24 @@ background-repeat: repeat-y;
  .community-section{padding:70px 0}
  .event-card{min-height:330px}
  .event-tree{clip-path:none;border-radius:18px}
- .event-cloud:before{border-radius:35px}
-}
+ .event-cloud:before{border-radius:35px}}
 
 /* =====================================
    近期活動｜統一復古郵票造型
 ===================================== */
 
-.community-section .event-card {
-    position: relative;
-    isolation: isolate;
-
-    height: 100%;
-    min-height: 390px;
-
-    padding: 38px 30px;
-
-    display: flex;
-    flex-direction: column;
-
-    background: #fffdf5;
-    border: none;
-    border-radius: 0;
-
-    /* 郵票鋸齒邊緣 */
+.community-section .event-card 
+{position: relative;
+ isolation: isolate;
+ height: 100%;
+ min-height: 390px;
+ padding: 38px 30px;
+ display: flex;
+ flex-direction: column;
+ background: #fffdf5;
+ border: none;
+ border-radius: 0;
+/* 郵票鋸齒邊緣 */
     clip-path: polygon(
         0% 3%, 3% 3%, 3% 0%,
         7% 0%, 7% 3%, 11% 3%,
@@ -775,58 +749,50 @@ background-repeat: repeat-y;
         19% 100%, 19% 97%, 15% 97%,
         15% 100%, 11% 100%, 11% 97%,
         7% 97%, 7% 100%, 3% 100%,
-        3% 97%, 0% 97%
-    );
+        3% 97%, 0% 97% );
 
-    box-shadow: 0 8px 25px rgba(75, 59, 38, 0.1);
-
-    transition: transform .35s ease,
-                filter .35s ease;
-}
+  box-shadow: 0 8px 25px rgba(75, 59, 38, 0.1);
+  transition: transform .35s ease,
+                filter .35s ease;}
 
 /* 郵票內框 */
-.community-section .event-card::before {
-    content: "";
+.community-section .event-card::before 
+{content: "";
     position: absolute;
     inset: 13px;
 
     border: 1px dashed #cbbda6;
 
     pointer-events: none;
-    z-index: -1;
-}
+    z-index: -1;}
 
 /* 滑鼠效果 */
-.community-section .event-card:hover {
-    transform: translateY(-8px) rotate(-1deg);
-    filter: drop-shadow(0 12px 10px rgba(65, 55, 40, 0.15));
-}
+.community-section .event-card:hover 
+{transform: translateY(-8px) rotate(-1deg);
+filter: drop-shadow(0 12px 10px rgba(65, 55, 40, 0.15));}
 
 /* 日期 */
-.community-section .event-date {
-    display: flex;
-    align-items: baseline;
-    gap: 10px;
+.community-section .event-date 
+{display: flex;
+align-items: baseline;
+gap: 10px;
 
-    color: #b43235;
-    margin: 12px 0 25px;
-}
+color: #b43235;
+margin: 12px 0 25px;}
 
-.community-section .event-date strong {
-    font-size: 48px;
-    font-weight: 800;
-    line-height: 1;
-}
+.community-section .event-date strong 
+{font-size: 48px;
+font-weight: 800;
+line-height: 1;}
 
-.community-section .event-date span {
-    font-size: 14px;
-    letter-spacing: 3px;
-    font-weight: 700;
-}
+.community-section .event-date span 
+{font-size: 14px;
+letter-spacing: 3px;
+font-weight: 700;}
 
 /* 活動標籤 */
-.community-section .event-tag {
-    display: inline-block;
+.community-section .event-tag 
+{display: inline-block;
     align-self: flex-start;
 
     background: #f4dfd4;
@@ -836,131 +802,75 @@ background-repeat: repeat-y;
     border-radius: 20px;
 
     font-size: 13px;
-    margin-bottom: 17px;
-}
+    margin-bottom: 17px;}
 
 /* 活動標題 */
-.community-section .event-card h3 {
-    color: #24543d;
-    font-size: 21px;
-    font-weight: 800;
-    margin-bottom: 14px;
-}
+.community-section .event-card h3 
+{color: #24543d;font-size: 21px;font-weight: 800;margin-bottom: 14px;}
 
 /* 活動介紹 */
-.community-section .event-card p {
-    color: #887f70;
-    font-size: 14px;
-    line-height: 1.9;
-    margin-bottom: 20px;
-}
+.community-section .event-card p 
+{color: #887f70;font-size: 14px;line-height: 1.9;margin-bottom: 20px;}
 
 /* 報名按鈕 */
-.community-section .event-register-btn {
-    margin-top: auto;
-    align-self: flex-start;
+.community-section .event-register-btn {margin-top: auto;align-self: flex-start;
+color: #b43235;font-weight: 700;text-decoration: none;transition: .3s ease;}
 
-    color: #b43235;
-    font-weight: 700;
-    text-decoration: none;
-
-    transition: .3s ease;
-}
-
-.community-section .event-register-btn:hover {
-    color: #24543d;
-    letter-spacing: 1px;
-
-}
+.community-section .event-register-btn:hover 
+{color: #24543d;
+ letter-spacing: 1px;}
 
 
 /* 手機版 */
-@media (max-width: 767px) {
-    .community-section .event-card {
+@media (max-width: 767px) {.community-section .event-card {
         min-height: 340px;
-        padding: 35px 28px;
-    }
-}
+        padding: 35px 28px;}}
 
 /* =====================================================
-   剩但快樂！｜手機版專用 CSS
-   用途：只覆蓋手機畫面，不改動桌機版樣式
-   建議：在原本 style.css 後面載入本檔
+   剩但快樂！｜手機版 CSS
    ===================================================== */
-
-
 
 @media screen and (max-width: 767px) {
 
   /* ---------- 全站基本設定 ---------- */
   html,
-  body {
-    width: 100%;
+  body {width: 100%;
     max-width: 100%;
-    overflow-x: hidden;
-  }
+    overflow-x: hidden;}
 
   body,
   button,
   input,
   textarea,
-  select {
-    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
-  }
+  select {font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;}
 
-  body {
-    font-size: 15px;
-    line-height: 1.9;
-  }
+  body {font-size: 15px;line-height: 1.9;}
 
-  .container {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
+  .container {padding-left: 20px;padding-right: 20px; }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
+  h1, h2, h3, h4, h5, h6 
+  {font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
     letter-spacing: .01em !important;
     word-break: normal;
-    overflow-wrap: break-word;
-  }
+    overflow-wrap: break-word;}
 
-  p {
-    line-height: 1.95;
-    letter-spacing: .01em;
-  }
+  p {line-height: 1.95;
+    letter-spacing: .01em; }
 
   /* ---------- 首頁 Hero ---------- */
-  .hero {
-    padding: 58px 0 45px;
-  }
+  .hero {padding: 58px 0 45px;}
 
-  .hero-visual {
-    height: 315px;
-    margin-top: 5px;
-  }
+  .hero-visual {height: 315px;margin-top: 5px;}
 
-  .sun-shape {
-    width: 260px;
-    height: 260px;
-  }
+  .sun-shape {width: 260px;height: 260px;}
 
-  .card-main {
-    height: 230px;
-  }
+  .card-main {height: 230px; }
 
-  .food-illustration {
-    font-size: 90px;
-  }
+  .food-illustration {font-size: 90px;}
 
-  .tag-top {
-    right: 0;
-    top: 8px;
-  }
+  .tag-top {right: 0;top: 8px; }
 
-  .tag-bottom {
-    bottom: 12px;
-  }
+  .tag-bottom {bottom: 12px;}
 
   /* ---------- 隱藏手機版不需要的雪花／星號 ---------- */
   .hero-note .note-icon,
@@ -970,138 +880,94 @@ background-repeat: repeat-y;
   .snowflake-image,
   .snowflake-decoration,
   .snowflake-sticker,
-  .snowflake-emoji {
-    display: none !important;
-  }
+  .snowflake-emoji {display: none !important;}
 
   /* 報名頁標題區用 CSS 偽元素做出的雪花也隱藏 */
   body:has(.register-wrap) .hero::before,
-  body:has(.register-wrap) .hero::after {
-    content: none !important;
-    display: none !important;
-  }
+  body:has(.register-wrap) .hero::after 
+  {content: none !important;
+   display: none !important;}
 
   /* ---------- 一般內容區 ---------- */
-  .section {
-    padding: 65px 0;
-  }
+  .section {padding: 65px 0;}
 
-  .market-tools {
-    align-items: stretch;
-  }
+  .market-tools {align-items: stretch;}
 
-  .filter-list {
-    gap: 6px;
-  }
+  .filter-list {gap: 6px;}
 
-  .filter-btn {
-    padding: 8px 11px;
-  }
+  .filter-btn {padding: 8px 11px; }
 
-  .quick-stats .stat strong {
-    font-size: 1.35rem;
-  }
+  .quick-stats .stat strong {font-size: 1.35rem;}
 
-  .quick-stats .stat small {
-    font-size: .65rem;
-  }
+  .quick-stats .stat small {font-size: .65rem;}
 
-  .impact-board {
-    padding: 18px;
-  }
+  .impact-board {padding: 18px; }
 
-  .cta-box {
-    padding: 28px;
-    display: block;
-  }
+  .cta-box {padding: 28px;display: block;}
 
-  .cta-box .btn {
-    margin-top: 22px;
-  }
+  .cta-box .btn {margin-top: 22px;}
 
-  .footer-copy {
-    text-align: left;
-  }
+  .footer-copy {text-align: left;}
 
   /* ---------- 首頁理念區：貼圖不遮字 ---------- */
-  .how-section {
-    padding-top: 58px;
-    padding-bottom: 58px;
-  }
+  .how-section {padding-top: 58px;padding-bottom: 58px;}
 
   .how-section > .how-sticker,
-  .how-section .how-sticker {
-    display: none !important;
-  }
+  .how-section .how-sticker {display: none !important; }
 
-  .how-section .section-heading {
-    position: relative;
+  .how-section .section-heading 
+  {position: relative;
     z-index: 2;
     padding: 0 4px;
-    margin-bottom: 30px !important;
-  }
+    margin-bottom: 30px !important;}
 
-  .how-section .section-heading h2 {
-    font-size: 27px;
+  .how-section .section-heading h2 
+  {font-size: 27px;
     line-height: 1.55;
-    margin-bottom: 12px;
-  }
+    margin-bottom: 12px;}
 
-  .how-section .section-heading p {
-    font-size: 14px;
-    line-height: 1.95;
-  }
+  .how-section .section-heading p 
+  {font-size: 14px;
+    line-height: 1.95;}
 
-  .how-section .step-card {
-    position: relative;
-    z-index: 1;
-  }
+  .how-section .step-card 
+  {position: relative;
+    z-index: 1; }
 
   /* ---------- 首頁近期活動：標題 ---------- */
-  .community-section {
-    padding: 58px 0 65px;
-  }
+  .community-section 
+  {padding: 58px 0 65px;}
 
   .community-section > .how-sticker,
-  .community-section .how-sticker {
-    display: none !important;
-  }
+  .community-section .how-sticker {display: none !important;}
 
-  .community-section .container {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
+  .community-section .container {padding-left: 20px;padding-right: 20px;}
 
-  .community-heading {
-    position: relative;
+  .community-heading 
+  {position: relative;
     z-index: 2;
     margin-bottom: 32px;
     padding: 0 4px;
-    text-align: center;
-  }
+    text-align: center;}
 
-  .community-heading h2 {
-    font-size: 27px;
+  .community-heading h2 
+  {font-size: 27px;
     line-height: 1.55;
-    margin: 12px 0;
-  }
+    margin: 12px 0;}
 
-  .community-heading p {
-    font-size: 14px;
-    line-height: 1.9;
-  }
+  .community-heading p 
+  {font-size: 14px;
+    line-height: 1.9;}
 
   /* ---------- 首頁三張活動卡片：統一郵票造型 ---------- */
-  .community-section .row {
-    row-gap: 20px;
-  }
+  .community-section .row 
+  {row-gap: 20px;}
 
-  .community-section .row > [class*="col-"] {
-    width: 100%;
-  }
+  .community-section .row > [class*="col-"] 
+  {width: 100%;}
 
-  .community-section .event-card {
-    position: relative;
+  .community-section .event-card 
+  { position: relative;
     min-height: 340px;
     height: 100%;
     padding: 34px 27px 30px;
@@ -1117,56 +983,41 @@ background-repeat: repeat-y;
       76% 100%, 76% 98%, 70% 98%, 70% 100%, 64% 100%, 64% 98%, 58% 98%,
       58% 100%, 52% 100%, 52% 98%, 46% 98%, 46% 100%, 40% 100%, 40% 98%,
       34% 98%, 34% 100%, 28% 100%, 28% 98%, 22% 98%, 22% 100%, 16% 100%,
-      16% 98%, 10% 98%, 10% 100%, 4% 100%, 4% 98%, 0 98%
-    );
-  }
+      16% 98%, 10% 98%, 10% 100%, 4% 100%, 4% 98%, 0 98%);}
 
-  .community-section .event-card::before {
-    inset: 12px;
-  }
+  .community-section .event-card::before 
+  {inset: 12px;}
 
-  .community-section .event-date {
-    margin: 8px 0 22px;
-  }
+  .community-section .event-date 
+  {margin: 8px 0 22px;}
 
-  .community-section .event-date strong {
-    font-size: 46px;
-  }
+  .community-section .event-date strong 
+  {font-size: 46px;}
 
-  .community-section .event-card h3 {
-    font-size: 21px;
-    line-height: 1.55;
-  }
+  .community-section .event-card h3 
+  {font-size: 21px;line-height: 1.55;}
 
-  .community-section .event-card p {
-    font-size: 14px;
-    line-height: 1.95;
-  }
+  .community-section .event-card p 
+  {font-size: 14px;line-height: 1.95;}
 
   /* ---------- 商品列表：手機單欄 ---------- */
-  #productGrid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
+  #productGrid {grid-template-columns: 1fr;gap: 16px;}
 
-  .food-photo {
-    height: 230px;
-  }
+  .food-photo {height: 230px;
+}
 
   /* ---------- 導覽列 Logo ---------- */
-  .logo-image {
-    width: 125px;
-    max-width: 42vw;
-  }
+  .logo-image 
+  {width: 125px;
+  max-width: 42vw; }
 
   /* ---------- 報名頁：只調整手機，不影響首頁 ---------- */
-  body:has(.register-wrap) .hero {
-    padding: 48px 18px 38px;
-    text-align: center;
-  }
+  body:has(.register-wrap) .hero 
+  {padding: 48px 18px 38px;
+    text-align: center;}
 
-  body:has(.register-wrap) .main-title {
-    max-width: 100%;
+  body:has(.register-wrap) .main-title 
+  { max-width: 100%;
     margin: 12px auto;
     font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
     font-size: clamp(25px, 7vw, 31px);
@@ -1174,92 +1025,65 @@ background-repeat: repeat-y;
     line-height: 1.55;
     letter-spacing: 0 !important;
     word-break: normal;
-    overflow-wrap: break-word;
-  }
+    overflow-wrap: break-word;}
 
-  body:has(.register-wrap) .subtitle {
-    max-width: 32em;
+  body:has(.register-wrap) .subtitle 
+  { max-width: 32em;
     margin: 0 auto;
     font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
     font-size: 14px;
-    line-height: 1.9;
-  }
+    line-height: 1.9;}
 
-  body:has(.register-wrap) .register-wrap {
-    padding-left: 14px;
+  body:has(.register-wrap) .register-wrap 
+  { padding-left: 14px;
     padding-right: 14px;
-    margin-bottom: 48px;
-  }
+    margin-bottom: 48px;}
 
-  body:has(.register-wrap) .form-card {
-    padding: 24px 17px;
-  }
+  body:has(.register-wrap) .form-card 
+  {padding: 24px 17px; }
 
-  body:has(.register-wrap) .form-card::before {
-    inset: 7px;
-  }
+  body:has(.register-wrap) .form-card::before 
+  {inset: 7px;}
 
-  body:has(.register-wrap) .section-heading {
-    align-items: center;
+  body:has(.register-wrap) .section-heading 
+  {align-items: center;
     gap: 10px;
     font-size: 19px;
-    line-height: 1.5;
-  }
+    line-height: 1.5;}
 
-  body:has(.register-wrap) .section-heading small {
-    font-size: 9px;
-    letter-spacing: 1.5px;
-  }
+  body:has(.register-wrap) .section-heading small 
+  { font-size: 9px;letter-spacing: 1.5px;}
 
   body:has(.register-wrap) .event-grid {
     grid-template-columns: 1fr;
-    gap: 14px;
-  }
+    gap: 14px;}
 
-  body:has(.register-wrap) .event-option {
-    min-height: 0;
-    padding: 22px 18px;
-  }
+  body:has(.register-wrap) .event-option {min-height: 0;padding: 22px 18px;}
 
-  body:has(.register-wrap) .event-name {
-    font-size: 17px;
-    line-height: 1.6;
-  }
+  body:has(.register-wrap) .event-name {font-size: 17px;line-height: 1.6;}
 
-  body:has(.register-wrap) .event-desc {
-    font-size: 13px;
-    line-height: 1.85;
-  }
+  body:has(.register-wrap) .event-desc {font-size: 13px;line-height: 1.85;}
 
   /* 表單欄位避免手機輸入時版面超出 */
   body:has(.register-wrap) input,
   body:has(.register-wrap) textarea,
-  body:has(.register-wrap) select {
-    max-width: 100%;
-    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;
-  }
-}
+  body:has(.register-wrap) select
+   {max-width: 100%;
+    font-family: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif !important;}}
 
 /* 小尺寸手機：再微調留白與卡片 */
 @media screen and (max-width: 380px) {
-  .container {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
+  .container {padding-left: 16px;
+    padding-right: 16px;}
 
-  .community-section .event-card {
-    padding-left: 23px;
-    padding-right: 23px;
-  }
+  .community-section .event-card {padding-left: 23px;
+    padding-right: 23px;}
 
   .community-heading h2,
-  .how-section .section-heading h2 {
-    font-size: 24px;
-  }
+  .how-section .section-heading h2 {font-size: 24px;}
 
-  body:has(.register-wrap) .main-title {
-    font-size: 25px;
-  }
+  body:has(.register-wrap) .main-title 
+  {font-size: 25px;}
 }
 
 /* ==================================
@@ -1270,13 +1094,11 @@ body,
 button,
 input,
 textarea,
-select {
-    font-family: 'Noto Serif TC',
+select {font-family: 'Noto Serif TC',
                  'Songti TC',
                  'Noto Serif CJK TC',
                  'PMingLiU',
-                 serif !important;
-}
+                 serif !important;}
 
 /* 全站標題 */
 h1, h2, h3, h4, h5, h6 {
@@ -1284,61 +1106,41 @@ h1, h2, h3, h4, h5, h6 {
                  'Songti TC',
                  serif !important;
     font-weight: 700;
-    letter-spacing: 1px;
-}
+    letter-spacing: 1px;}
 
 /* 內文 */
-p, li, a, span, label {
-    font-family: 'Noto Serif TC',
-                 'Songti TC',
-                 serif;
-}
+p, li, a, span, label {font-family: 'Noto Serif TC','Songti TC',serif;}
 
 /* 報名頁標題 */
-.register-heading h1 {
-    font-weight: 800;
-    letter-spacing: 2px;
-}
+.register-heading h1 {font-weight: 800;
+    letter-spacing: 2px;}
 
 /* 報名頁內文 */
 .register-heading p {
     font-weight: 400;
     letter-spacing: 1px;
-    line-height: 2;
-}
+    line-height: 2;}
 
 /* 活動卡片 */
-.event-card h3 {
-    font-weight: 700;
-}
+.event-card h3 {font-weight: 700;}
 
-.event-card p {
-    font-weight: 400;
-    line-height: 2;
-}
+.event-card p {font-weight: 400;
+    line-height: 2;}
 
 /* 手機版字體 */
 @media (max-width: 767px) {
 
-    body {
-        font-size: 15px;
-        line-height: 1.9;
-    }
+    body {font-size: 15px;
+        line-height: 1.9;}
 
-    h1, h2 {
-        letter-spacing: 1px;
-        line-height: 1.5;
-    }
+    h1, h2 {letter-spacing: 1px;
+        line-height: 1.5;}
 
-    h3 {
-        letter-spacing: 0.5px;
-        line-height: 1.6;
-    }
+    h3 {letter-spacing: 0.5px;
+        line-height: 1.6;}
 
-    p {
-        letter-spacing: 0.5px;
-        line-height: 2;
-    }
+    p {letter-spacing: 0.5px;
+        line-height: 2;}
 }
 
 /* 手機版強制使用 Noto Serif TC 明體 */
@@ -1351,47 +1153,31 @@ p, li, a, span, label {
     button,
     input,
     textarea,
-    select {
-        font-family: "Noto Serif TC", serif !important;
-    }
+    select {font-family: "Noto Serif TC", serif !important;}
 
     h1, h2, h3, h4, h5, h6,
-    p, span, a, label {
-        font-family: "Noto Serif TC", serif !important;
-    }
-
-}
+    p, span, a, label {font-family: "Noto Serif TC", serif !important;}}
 
 /* =====================================================
    最終手機版修正層
    僅作用於 767px 以下；桌機樣式完全不覆蓋
    ===================================================== */
 @media screen and (max-width: 767px) {
-  html, body {
-    width: 100%;
+  html, body { width: 100%;
     max-width: 100%;
-    overflow-x: clip;
-  }
+    overflow-x: clip;}
 
   /* 手機優先使用確實載入的 Noto Serif TC 明體 */
   html, body, body *,
-  button, input, textarea, select {
-    font-family: "Noto Serif TC", "Songti TC", "Noto Serif CJK TC",
-                 "PMingLiU", "MingLiU", serif !important;
-  }
+  button, input, textarea, select {font-family: "Noto Serif TC", "Songti TC", "Noto Serif CJK TC",
+                 "PMingLiU", "MingLiU", serif !important;}
 
-  body {
-    font-size: 15px;
-    line-height: 1.9;
-  }
+  body {font-size: 15px;
+    line-height: 1.9;}
 
-  img, video, iframe {
-    max-width: 100%;
-  }
+  img, video, iframe {max-width: 100%;}
 
-  .container, .container-fluid {
-    max-width: 100%;
-  }
+  .container, .container-fluid {max-width: 100%;}
 
   /* 手機裝飾不遮擋標題及內文 */
   .how-section .how-sticker,
@@ -1400,106 +1186,77 @@ p, li, a, span, label {
   .snowflake-decoration, .snowflake-sticker,
   .snowflake-emoji,
   .hero-note .note-icon,
-  .leaf-two {
-    display: none !important;
-  }
+  .leaf-two {display: none !important;}
 
   /* 首頁主視覺 */
-  .hero {
-    padding: 48px 0 38px;
-  }
+  .hero {padding: 48px 0 38px;}
 
-  .hero h1, h1 {
-    font-size: clamp(29px, 8vw, 38px);
+  .hero h1, h1 {font-size: clamp(29px, 8vw, 38px);
     line-height: 1.5;
     letter-spacing: 0 !important;
     word-break: normal;
-    overflow-wrap: anywhere;
-  }
+    overflow-wrap: anywhere;}
 
-  .hero-copy {
-    font-size: 14px;
-    line-height: 1.9;
-  }
+  .hero-copy {font-size: 14px;
+    line-height: 1.9;}
 
-  .hero-visual {
-    height: 285px;
-    margin-top: 12px;
-  }
+  .hero-visual {height: 285px;
+    margin-top: 12px;}
 
-  .sun-shape {
-    width: min(235px, 68vw);
-    height: min(235px, 68vw);
-  }
+  .sun-shape {width: min(235px, 68vw);
+    height: min(235px, 68vw);}
 
-  .card-main {
-    width: min(290px, 78%);
-    height: 215px;
-  }
+  .card-main {width: min(290px, 78%);
+    height: 215px;}
 
-  .hero-food-image {
-    width: 190px;
-    height: 190px;
-  }
+  .hero-food-image {width: 190px;
+    height: 190px;}
 
-  .floating-tag {
-    font-size: 11px;
-    padding: 9px 11px;
-  }
+  .floating-tag {font-size: 11px;
+    padding: 9px 11px;}
 
   .tag-top { top: 4px; right: 0; }
   .tag-bottom { bottom: 5px; left: 0; }
 
   /* 區塊標題與一般內容 */
-  .section {
-    padding: 54px 0;
-  }
+  .section { padding: 54px 0;}
 
   .section-heading h2,
   .impact-section h2,
   .community-heading h2,
-  .events-heading h2 {
-    font-size: 26px;
+  .events-heading h2 
+  { font-size: 26px;
     line-height: 1.55;
     letter-spacing: 0 !important;
-    overflow-wrap: anywhere;
-  }
+    overflow-wrap: anywhere;}
 
   .section-heading p,
   .community-heading p,
-  .impact-section p {
-    font-size: 14px;
-    line-height: 1.9;
-  }
+  .impact-section p 
+  { font-size: 14px;
+    line-height: 1.9;}
 
   /* 三張活動卡片：同一奶油白郵票造型 */
-  .community-section {
-    padding: 58px 0 62px;
-  }
+  .community-section {padding: 58px 0 62px;}
 
-  .community-section .container {
-    padding-left: 18px;
-    padding-right: 18px;
-  }
+  .community-section .container 
+  {padding-left: 18px;
+    padding-right: 18px;}
 
-  .community-heading {
-    margin-bottom: 30px;
-    padding: 0 5px;
-  }
+  .community-heading 
+  { margin-bottom: 30px;
+    padding: 0 5px;}
 
-  .community-section .row {
-    row-gap: 20px;
-  }
+  .community-section .row {row-gap: 20px;}
 
-  .community-section .row > [class*="col-"] {
-    width: 100%;
-  }
+  .community-section .row > [class*="col-"] 
+  {width: 100%;}
 
   .community-section .event-card,
   .community-section .event-card.event-cloud,
   .community-section .event-card.event-stamp,
-  .community-section .event-card.event-tree {
-    min-height: 320px;
+  .community-section .event-card.event-tree 
+  { min-height: 320px;
     height: 100%;
     padding: 34px 27px 30px;
     display: flex;
@@ -1522,202 +1279,131 @@ p, li, a, span, label {
       16% 98%, 10% 98%, 10% 100%, 4% 100%, 4% 98%, 0 98%
     ) !important;
     box-shadow: 0 8px 22px rgba(75, 59, 38, .10);
-    overflow: hidden;
-  }
+    overflow: hidden;}
 
-  .community-section .event-card::before {
-    content: "";
+  .community-section .event-card::before 
+  {content: "";
     position: absolute;
     inset: 12px;
     border: 1px dashed #cbbda6;
     pointer-events: none;
     z-index: 0;
     background: transparent;
-    border-radius: 0;
-  }
+    border-radius: 0;}
 
-  .community-section .event-card > * {
-    position: relative;
-    z-index: 1;
-  }
+  .community-section .event-card > * 
+  { position: relative;
+    z-index: 1;}
 
-  .community-section .event-card .event-date {
-    margin: 8px 0 20px;
-    gap: 9px;
-  }
+  .community-section .event-card .event-date 
+  { margin: 8px 0 20px;
+    gap: 9px;}
 
-  .community-section .event-card .event-date strong {
-    font-size: 44px;
-    line-height: 1;
-  }
+  .community-section .event-card .event-date strong 
+  { font-size: 44px;
+    line-height: 1;}
 
-  .community-section .event-card h3 {
-    color: #24543d;
+  .community-section .event-card h3 
+  { color: #24543d;
     font-size: 20px;
     line-height: 1.55;
-    margin-bottom: 12px;
-  }
+    margin-bottom: 12px;}
 
-  .community-section .event-card p {
-    color: #887f70;
+  .community-section .event-card p 
+  { color: #887f70;
     font-size: 13px;
     line-height: 1.85;
     min-height: 0;
-    margin-bottom: 16px;
-  }
+    margin-bottom: 16px;}
 
-  .community-section .event-register-btn {
-    margin-top: auto;
-    align-self: flex-start;
-  }
+  .community-section .event-register-btn 
+  {margin-top: auto;
+   align-self: flex-start;}
 
   .community-section .event-tree:before,
-  .community-section .event-tree .tree-star {
-    display: none !important;
-  }
+  .community-section .event-tree .tree-star 
+  {display: none !important; }
 
   /* 商品清單、圖片與篩選器 */
-  #productGrid {
-    grid-template-columns: 1fr !important;
-    gap: 16px;
-  }
+  #productGrid {grid-template-columns: 1fr !important;
+    gap: 16px;}
 
-  #productGrid > [class*="col-"] {
-    width: 100%;
-  }
+  #productGrid > [class*="col-"] {width: 100%;}
+  .food-photo {height: 210px !important;}
 
-  .food-photo {
-    height: 210px !important;
-  }
+  .food-image {object-fit: contain !important;}
 
-  .food-image {
-    object-fit: contain !important;
-  }
+  .market-tools {align-items: stretch;
+    gap: 12px;}
 
-  .market-tools {
-    align-items: stretch;
-    gap: 12px;
-  }
+  .search-wrap {width: 100%;
+    min-width: 0;}
 
-  .search-wrap {
-    width: 100%;
-    min-width: 0;
-  }
+  .filter-list {gap: 7px; }
 
-  .filter-list {
-    gap: 7px;
-  }
-
-  .filter-btn {
-    padding: 8px 11px;
-    font-size: 12px;
-  }
+  .filter-btn {padding: 8px 11px;font-size: 12px;}
 
   /* 其他區塊 */
-  .how-section {
-    padding-top: 54px;
-    padding-bottom: 54px;
-  }
+  .how-section {padding-top: 54px;
+    padding-bottom: 54px;}
 
-  .how-section .section-heading {
-    z-index: 2;
+  .how-section .section-heading {z-index: 2;
     position: relative;
-    margin-bottom: 28px !important;
-  }
+    margin-bottom: 28px !important;}
 
-  .step-card {
-    padding: 22px;
-  }
+  .step-card {padding: 22px;}
 
-  .impact-board {
-    padding: 16px;
-  }
+  .impact-board {padding: 16px;}
 
-  .impact-item {
-    gap: 12px;
-    padding: 13px 4px;
-  }
+  .impact-item {gap: 12px;
+    padding: 13px 4px;}
 
-  .impact-icon {
-    flex: 0 0 52px;
+  .impact-icon {flex: 0 0 52px;
     width: 52px;
-    height: 52px;
-  }
+    height: 52px;}
 
-  .cta-section {
-    padding-bottom: 55px;
-  }
+  .cta-section {padding-bottom: 55px;}
 
-  .cta-box {
-    display: block;
-    padding: 25px 22px;
-  }
+  .cta-box {display: block;
+    padding: 25px 22px;}
 
-  .cta-box .btn {
-    margin-top: 18px;
-  }
+  .cta-box .btn {margin-top: 18px;}
 
-  .footer-copy {
-    text-align: left;
-  }
+  .footer-copy {text-align: left;}
 
-  .logo-image {
-    width: 120px;
-    max-width: 42vw;
-  }
+  .logo-image {width: 120px;
+    max-width: 42vw;}
 
   /* 報名頁：手機表單不超出螢幕 */
-  body:has(.register-wrap) .hero {
-    padding: 42px 16px 32px;
-    text-align: center;
-  }
+  body:has(.register-wrap) .hero {padding: 42px 16px 32px;
+    text-align: center;}
 
-  body:has(.register-wrap) .main-title {
-    max-width: 100%;
+  body:has(.register-wrap) .main-title 
+  { max-width: 100%;
     font-size: clamp(24px, 7vw, 30px);
     line-height: 1.55;
     letter-spacing: 0 !important;
-    overflow-wrap: anywhere;
-  }
+    overflow-wrap: anywhere;}
 
-  body:has(.register-wrap) .subtitle {
-    font-size: 14px;
-    line-height: 1.9;
-  }
+  body:has(.register-wrap) .subtitle {font-size: 14px;
+    line-height: 1.9;}
 
-  body:has(.register-wrap) .register-wrap {
-    padding-left: 12px;
-    padding-right: 12px;
-  }
+  body:has(.register-wrap) .register-wrap {padding-left: 12px;
+    padding-right: 12px;}
 
-  body:has(.register-wrap) .form-card {
-    padding: 22px 15px;
-  }
+  body:has(.register-wrap) .form-card {padding: 22px 15px; }
 
   body:has(.register-wrap) input,
   body:has(.register-wrap) textarea,
-  body:has(.register-wrap) select {
-    max-width: 100%;
-    font-size: 16px;
-  }
-}
+  body:has(.register-wrap) select {max-width: 100%;font-size: 16px; }}
 
 /* 較窄手機 */
 @media screen and (max-width: 380px) {
-  .container {
-    padding-left: 15px;
-    padding-right: 15px;
-  }
+  .container {padding-left: 15px;padding-right: 15px;}
 
-  .community-section .event-card {
-    padding-left: 23px;
-    padding-right: 23px;
-  }
+  .community-section .event-card {padding-left: 23px;padding-right: 23px;}
 
-  .community-section .event-card .event-date strong {
-    font-size: 40px;
-  }
-}
+  .community-section .event-card .event-date strong {font-size: 40px;}}
 
 
 
